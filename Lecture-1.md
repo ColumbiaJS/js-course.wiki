@@ -17,3 +17,5 @@ false == 'false' // false
 false == '0'     // true
 " \t\r\n " == 0  // true
 ```
+
+Triple equals does "the right thing" in all situations with the notable exception of NaN, which we'll get to.
