@@ -19,3 +19,9 @@ false == '0'     // true
 ```
 
 Triple equals does "the right thing" in all situations with the notable exception of NaN, which we'll get to.
+
+## JavaScript does not have block scope
+
+Block scope means that variables are valid inside of the block in which they occur or inside of any nested block, and not outside of it.  This is not the case in JavaScript.
+
+In JavaScript, variables are declared at the top of the function in which they are declared, no matter where you declare them.
