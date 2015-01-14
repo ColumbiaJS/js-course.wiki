@@ -1,0 +1,19 @@
+## Good parts and bad parts
+
+Douglas Crockford on JavaScript's good and bad parts:
+
+"Every language has good parts and every language has bad parts - it's just inevitable. Every designer intends to create a language composed only of good parts but things always go wrong unexpectedly.  Now Javascript is unique in that its good parts are some of the best good parts ever put into a programming language, and its bad parts are some of the worst parts ever put into a programming language."
+
+
+
+
+Always use ```===```.  Never use ``==``, which does type coercion before doing its comparison.  Most significantly, equality with the double equals in JavaScript is not transivitive!
+
+```js
+0 == ''          // true
+0 == '0'         // true
+'' == '0'        // false
+false == 'false' // false
+false == '0'     // true
+" \t\r\n " == 0  // true
+```
