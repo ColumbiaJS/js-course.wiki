@@ -8,3 +8,6 @@ If you're on a mac, get homebrew.
 Download node.
 
 Set up grunt.
+
+### A note on grunt vs. gulp
+
