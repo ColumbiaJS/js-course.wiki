@@ -10,8 +10,9 @@ If you're on a mac, get homebrew.
 3. Make sure NPM is also installed (it now comes bundled with node) `$ npm -v`
 4. Install grunt globally using `$ npm install -g grunt-cli`
 5. Install bower globally using `$ npm install -g bower`
-6. Create a git repo with a README
-7. Create a package.json file with `$ npm init`
+6. Install yeoman `$ npm install -g yo`
+7. Create a git repo with a README
+8. Create a package.json file with `$ npm init`
 
 
 [[ https://i.cloudup.com/bDkmXyEmr5.png | height=80px | alt=Grunt]]
