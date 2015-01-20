@@ -3,6 +3,8 @@ Welcome to the js-course wiki!
 
 ## Resources
 
+[awesome-javascript](https://github.com/sorrycc/awesome-javascript) - A collection of awesome browser-side JavaScript libraries, resources, and shiny things.
+
 Pluralsight - Columbia Students can sign up for free [through Microsoft Dreamspark](https://pluralsight.com/training/offers/?cc=dreamspark):
 * [JavaScript from Scratch](http://www.pluralsight.com/courses/javascript-from-scratch)
 * [JavaScript Fundamentals for ES6](http://www.pluralsight.com/courses/javascript-fundamentals-es6)
@@ -75,18 +77,23 @@ Databases:
 * [lodash - A utility library delivering consistency, modularity, performance, & extras. 
 ](https://lodash.com/) - https://github.com/lodash/lodash
 * [request - Simplified HTTP request client.](https://github.com/request/request)
-* [colors - get colors in your node.js console](https://github.com/Marak/colors.js)
 * [q - A library for promises (CommonJS/Promises/A,B,D)](https://github.com/kriskowal/q)
 * [pg PostgreSQL client - pure javascript & libpq with the same API](https://github.com/brianc/node-postgres)
 * [fs-extra - contains methods that aren't included in the vanilla Node.js fs package. Such as mkdir -p, cp -r, and rm -rf.](https://github.com/jprichardson/node-fs-extra)
 * [http-server - a simple zero-configuration command-line http server](https://github.com/nodeapps/http-server)
 * [karma - A Spectacular Test Runner for JavaScript](https://github.com/karma-runner/karma)
+* [shelljs - Portable Unix shell commands for Node.js](https://github.com/arturadib/shelljs)
+* [marked - A markdown parser built for speed](https://github.com/chjj/marked)
+* [mongodb - A node.js driver for MongoDB](https://github.com/mongodb/node-mongodb-native)
+* [bluebird - Full featured Promises/A+ implementation with exceptionally good performance](https://github.com/petkaantonov/bluebird)
+* [mysql - A node.js driver for mysql. It is written in JavaScript, does not require compiling, and is 100% MIT licensed.](https://github.com/felixge/node-mysql)
+* [chalk - Terminal string styling done right. Created because the `colors` module does some really horrible things.](https://github.com/sindresorhus/chalk)
 
 
 ### Server Frameworks
-* express
-* koa
-* RESTify
+* [express]()
+* [koa]()
+* [restify - REST framework](https://github.com/mcavage/node-restify)
 * [hapi - HTTP Server framework](http://hapijs.com/) - https://github.com/hapijs/hapi
 
 ![http-server](https://github.com/nodeapps/http-server/raw/master/screenshots/public.png)
