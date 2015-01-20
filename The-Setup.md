@@ -11,7 +11,7 @@ If you're on a mac, get homebrew.
 4. Install grunt globally using `
 5. Install bower globally using `
 
-[[ https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1" | alt=alt]]
+
 [[ https://i.cloudup.com/bDkmXyEmr5.png "Grunt and Grunt CLI" | height = 80px | alt=Grunt]]
 [[ https://cldup.com/Rg6WLgqccB.svg | height = 80px | alt=npm]]
 [[ https://cldup.com/0286W-2y27.png | height = 80px | alt=karma]]
