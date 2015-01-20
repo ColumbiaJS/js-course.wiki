@@ -15,6 +15,7 @@ Angular-specific:
 * [Angular Best Practices](http://www.pluralsight.com/courses/angular-best-practices)
 * [Testing AngularJS from Scratch](http://www.pluralsight.com/courses/testing-angularjs-from-scratch)
 * [AngularJS Patterns: Clean Code](http://www.pluralsight.com/courses/angularjs-patterns-clean-code)
+* [Continuous Integration and Deployment for AngularJS and Node.js](http://www.pluralsight.com/courses/continuous-integration-deployment-angularjs-nodejs)
 
 Other Important Frameworks/Libraries (React, D3, etc.):
 * [React Fundamentals](http://www.pluralsight.com/courses/react-fundamentals)
