@@ -67,6 +67,9 @@ http://caskroom.io
 
 Databases:
 * [MongoDB](http://www.mongodb.org/) - the only database you'll need for this course: install with ```$ brew update && brew install mongodb```
+* [redis](https://github.com/mranney/node_redis)
+* [mongoose - Mongoose MongoDB ODM](https://github.com/LearnBoost/mongoose)
+
 
 ## NPM
 * [n - Node version manager](https://github.com/tj/n)
@@ -88,7 +91,7 @@ Databases:
 * [bluebird - Full featured Promises/A+ implementation with exceptionally good performance](https://github.com/petkaantonov/bluebird)
 * [mysql - A node.js driver for mysql. It is written in JavaScript, does not require compiling, and is 100% MIT licensed.](https://github.com/felixge/node-mysql)
 * [chalk - Terminal string styling done right. Created because the `colors` module does some really horrible things.](https://github.com/sindresorhus/chalk)
-
+* [socket.io - node.js realtime framework server](https://github.com/Automattic/socket.io)
 
 ### Server Frameworks
 * [express]()
@@ -98,3 +101,5 @@ Databases:
 
 ![http-server](https://github.com/nodeapps/http-server/raw/master/screenshots/public.png)
 
+Testing Frameworks:
+[mocha](https://github.com/mochajs/mocha) - simple, flexible, fun test framework
