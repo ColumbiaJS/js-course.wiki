@@ -12,7 +12,7 @@ If you're on a mac, get homebrew.
 5. Install bower globally using `
 
 
-[[ https://i.cloudup.com/bDkmXyEmr5.png "Grunt and Grunt CLI" | height = 80px | alt=Grunt]]
+[[ https://i.cloudup.com/bDkmXyEmr5.png | height=80px | alt=Grunt]]
 [[ https://cldup.com/Rg6WLgqccB.svg | height = 80px | alt=npm]]
 [[ https://cldup.com/0286W-2y27.png | height = 80px | alt=karma]]
 [[ https://i.cloudup.com/Ka0R3QvWRs.png | height = 80px | alt=bower]]
