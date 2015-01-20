@@ -65,3 +65,29 @@ http://caskroom.io
 
 Databases:
 * [MongoDB](http://www.mongodb.org/) - the only database you'll need for this course: install with ```$ brew update && brew install mongodb```
+
+## NPM
+* [n - Node version manager](https://github.com/tj/n)
+* [nvm - the node version manager - Node Version Manager - Simple bash script to manage multiple active node.js versions](https://github.com/creationix/nvm)
+
+## Useful NPM packages:
+* [Commander.js - node.js command-line interfaces made easy](https://github.com/tj/commander.js)
+* [lodash - A utility library delivering consistency, modularity, performance, & extras. 
+](https://lodash.com/) - https://github.com/lodash/lodash
+* [request - Simplified HTTP request client.](https://github.com/request/request)
+* [colors - get colors in your node.js console](https://github.com/Marak/colors.js)
+* [q - A library for promises (CommonJS/Promises/A,B,D)](https://github.com/kriskowal/q)
+* [pg PostgreSQL client - pure javascript & libpq with the same API](https://github.com/brianc/node-postgres)
+* [fs-extra - contains methods that aren't included in the vanilla Node.js fs package. Such as mkdir -p, cp -r, and rm -rf.](https://github.com/jprichardson/node-fs-extra)
+* [http-server - a simple zero-configuration command-line http server](https://github.com/nodeapps/http-server)
+* [karma - A Spectacular Test Runner for JavaScript](https://github.com/karma-runner/karma)
+
+
+### Server Frameworks
+* express
+* koa
+* RESTify
+* [hapi - HTTP Server framework](http://hapijs.com/) - https://github.com/hapijs/hapi
+
+![http-server](https://github.com/nodeapps/http-server/raw/master/screenshots/public.png)
+
