@@ -13,6 +13,7 @@ Pluralsight - Columbia Students can sign up for free [through Microsoft Dreamspa
 Angular-specific:
 * [AngularJS Fundamentals](http://www.pluralsight.com/courses/angularjs-fundamentals)
 * [Angular Best Practices](http://www.pluralsight.com/courses/angular-best-practices)
+* [Building AngularJS and Node.js Apps with the MEAN Stack ](http://www.pluralsight.com/courses/building-angularjs-nodejs-apps-mean)
 * [Testing AngularJS from Scratch](http://www.pluralsight.com/courses/testing-angularjs-from-scratch)
 * [AngularJS Patterns: Clean Code](http://www.pluralsight.com/courses/angularjs-patterns-clean-code)
 * [Continuous Integration and Deployment for AngularJS and Node.js](http://www.pluralsight.com/courses/continuous-integration-deployment-angularjs-nodejs)
@@ -57,7 +58,10 @@ Command Line:
 * [more awesome zsh plugins and frameworks](https://github.com/unixorn/awesome-zsh-plugins)
 
 OS X application management:
-* [homebrew - The missing package manager for OS X](brew.sh) - on github at https://github.com/Homebrew/homebrew
+* [homebrew - The missing package manager for OS X](brew.sh) - on github at https://github.com/Homebrew/homebrew:
+  Install Homebrew with ```$ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"``` then ```$ brew install node``` if you want to manage node through homebrew
+* [homebrew-cask](https://github.com/caskroom/homebrew-cask) - A CLI workflow for the administration of Mac applications distributed as binaries 
+http://caskroom.io
 
 Databases:
 * [MongoDB](http://www.mongodb.org/) - the only database you'll need for this course: install with ```$ brew update && brew install mongodb```
