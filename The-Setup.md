@@ -8,8 +8,10 @@ If you're on a mac, get homebrew.
 1. Install [Node.js](http://nodejs.org/) (Node.js® is a platform built on Chrome's JavaScript runtime for easily building fast, scalable network applications. Node.js uses an event-driven, non-blocking I/O model that makes it lightweight and efficient, perfect for data-intensive real-time applications that run across distributed devices.)  Please note, you can install npm with curl using `curl -L https://npmjs.com/install.sh | sh` but you may have to setup the path and other configuration variables.  [See the README for more on this](https://github.com/npm/npm).
 2. Make sure Node.js has been installed by running `$ node -v`
 3. Make sure NPM is also installed (it now comes bundled with node) `$ npm -v`
-4. Install grunt globally using `
-5. Install bower globally using `
+4. Install grunt globally using `$ npm install -g grunt-cli`
+5. Install bower globally using `$ npm install -g bower`
+6. Create a git repo with a README
+7. Create a package.json file with `$ npm init`
 
 
 [[ https://i.cloudup.com/bDkmXyEmr5.png | height=80px | alt=Grunt]]
