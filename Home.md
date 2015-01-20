@@ -37,3 +37,27 @@ TDD/BDD:
 
 Best Practices for Software Startups:
 * [Best Practices for Software Startups](http://www.pluralsight.com/courses/startup-best-practices)
+
+### Editors and IDEs:
+
+Recommended:
+* [VIM](http://www.vim.org/)
+  * [Vundle (vim bundle), the plugin manager for vim](https://github.com/gmarik/Vundle.vim)
+  * [pathogen.vim, an alternative to Vundle, although I recommend Vundle](https://github.com/tpope/vim-pathogen/)
+* [Sublime Text](http://www.sublimetext.com/) - **Recommend**, although I recommend using it in Vintage mode (i.e. as a Vim editor)
+* [Atom editor](https://atom.io/) - not quite ready for prime time
+* [WebStorm - by far the best IDE for JavaScript development](https://www.jetbrains.com/webstorm/)
+
+
+Command Line:
+* [zsh](http://www.zsh.org/)
+* [oh-my-zsh](http://ohmyz.sh/) or [on github](https://github.com/robbyrussell/oh-my-zsh)
+* [rcm]()
+* [antigen](https://github.com/zsh-users/antigen) - perhaps better than oh-my-zsh, although I got on the oh-my-zsh bandwagon before antigen became a viable alternative
+* [more awesome zsh plugins and frameworks](https://github.com/unixorn/awesome-zsh-plugins)
+
+OS X application management:
+* [homebrew - The missing package manager for OS X](brew.sh) - on github at https://github.com/Homebrew/homebrew
+
+Databases:
+* [MongoDB](http://www.mongodb.org/) - the only database you'll need for this course: install with ```$ brew update && brew install mongodb```
