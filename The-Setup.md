@@ -11,18 +11,17 @@ If you're on a mac, get homebrew.
 4. Install grunt globally using `
 5. Install bower globally using `
 
-![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")
-![Grunt](https://i.cloudup.com/bDkmXyEmr5.png "Grunt and Grunt CLI" | height = 80px)
-![npm](https://cldup.com/Rg6WLgqccB.svg | height = 80px)
-![karma](https://cldup.com/0286W-2y27.png | height = 80px)
-![bower](https://i.cloudup.com/Ka0R3QvWRs.png | height = 80px)
-![gulp](https://raw.githubusercontent.com/gulpjs/artwork/master/gulp-2x.png | height = 80px)
-![less](https://i.cloudup.com/LYSQDzsBKK.png | height = 80px)
-![sass](http://sass-lang.com/assets/img/logos/logo-b6e1ef6e.svg | height = 80px)
-![yo](https://cldup.com/P3MQgWdDyG.png | height = 80px)
-![express](https://cldup.com/wpGXm1cWwB.png | height = 80px)
-![browserify](https://d21ii91i3y6o6h.cloudfront.net/gallery_images/from_proof/1647/small/1405586570/browserify-2-hexagon-sticker.png | height = 80px)
-![AngularJS](https://angularjs.org/img/AngularJS-large.png | height = 80px)
-![Sequelize](http://sequelizejs.com/images/logo.png | height = 80px) http://sequelizejs.com/ [Sequelize is an easy-to-use multi sql dialect object-relationship-mapper for node.js. It currently supports MySQL, MariaDB, SQLite, PostgreSQL and MSSQL.](https://github.com/sequelize/sequelize)
+[[ https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1" | alt=alt]]
+[[ https://i.cloudup.com/bDkmXyEmr5.png "Grunt and Grunt CLI" | height = 80px | alt=Grunt]]
+[[ https://cldup.com/Rg6WLgqccB.svg | height = 80px | alt=npm]]
+[[ https://cldup.com/0286W-2y27.png | height = 80px | alt=karma]]
+[[ https://i.cloudup.com/Ka0R3QvWRs.png | height = 80px | alt=bower]]
+[[ https://raw.githubusercontent.com/gulpjs/artwork/master/gulp-2x.png | height = 80px | alt=gulp]]
+[[ https://i.cloudup.com/LYSQDzsBKK.png | height = 80px | alt=less]]
+[[ http://sass-lang.com/assets/img/logos/logo-b6e1ef6e.svg | height = 80px | alt=sass]]
+[[ https://cldup.com/P3MQgWdDyG.png | height = 80px | alt=yo]]
+[[ https://cldup.com/wpGXm1cWwB.png | height = 80px | alt=express]]
+[[ https://d21ii91i3y6o6h.cloudfront.net/gallery_images/from_proof/1647/small/1405586570/browserify-2-hexagon-sticker.png | height = 80px | alt=browserify]]
+[[ https://angularjs.org/img/AngularJS-large.png | height = 80px | alt=AngularJS]]
+[[ http://sequelizejs.com/images/logo.png | height = 80px) http://sequelizejs.com/ [Sequelize is an easy-to-use multi sql dialect object-relationship-mapper for node.js. It currently supports MySQL, MariaDB, SQLite, PostgreSQL and MSSQL.](https://github.com/sequelize/sequelize | alt=Sequelize]]
 ### A note on grunt vs. gulp
-
