@@ -12,5 +12,17 @@ If you're on a mac, get homebrew.
 5. Install bower globally using `
 
 ![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")
+![Grunt](https://i.cloudup.com/bDkmXyEmr5.png "Grunt and Grunt CLI")
+![npm](https://cldup.com/Rg6WLgqccB.svg)
+![karma](https://cldup.com/0286W-2y27.png)
+![bower](https://i.cloudup.com/Ka0R3QvWRs.png)
+![gulp](https://raw.githubusercontent.com/gulpjs/artwork/master/gulp-2x.png)
+![less](https://i.cloudup.com/LYSQDzsBKK.png)
+![sass](http://sass-lang.com/assets/img/logos/logo-b6e1ef6e.svg)
+![yo](https://cldup.com/P3MQgWdDyG.png)
+![express](https://cldup.com/wpGXm1cWwB.png)
+![browserify](https://d21ii91i3y6o6h.cloudfront.net/gallery_images/from_proof/1647/small/1405586570/browserify-2-hexagon-sticker.png)
+![AngularJS](https://angularjs.org/img/AngularJS-large.png)
+![Sequelize](http://sequelizejs.com/images/logo.png) http://sequelizejs.com/ [Sequelize is an easy-to-use multi sql dialect object-relationship-mapper for node.js. It currently supports MySQL, MariaDB, SQLite, PostgreSQL and MSSQL.](https://github.com/sequelize/sequelize)
 ### A note on grunt vs. gulp
 
