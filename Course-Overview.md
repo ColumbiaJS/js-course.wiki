@@ -1,6 +1,8 @@
 <!-- MarkdownTOC depth=0 -->
 
 - [Some Epictetus to Live By](#some-epictetus-to-live-by)
+- [About Me](#about-me)
+- [Office Hours](#office-hours)
 - [JavaScript Style](#javascript-style)
 - [Books](#books)
   - [Read First:](#read-first)
@@ -28,6 +30,23 @@ Welcome to ColumbiaJS
 
 > The actual process of self-improvement is initially a matter of consciously slowing down one's thought processes to allow for reflection prior to assent. “Impression, wait for me a little. Let me see what you are, and what you represent” (2.18.24). As the habit of screening impressions becomes established, correct responses will begin to come automatically. Yet constant vigilance is still required, to guard against backsliding (4.3). One can never rely solely on habituation.
 
+## About Me
+Lev Brie
+ldb2001@columbia.edu
+
+Did my undergrad here and at Stanford.  Did a Masters in France in linguistics and literary theory.  Started a PhD. in Philosophy - dropped out to become an entrepreneur.  Discovered CS.  Never looked back.
+
+M.S. in C.S. from Columbia
+Founder: Telepath.io
+
+## Office Hours
+Instructor:
+Lev Brie
+Office Hours: Wed. 12-2, Room 457
+
+T.A.
+Morris Hopkins
+Office Hours: TBD, Tentatively Saturday
 
 ## JavaScript Style
 
