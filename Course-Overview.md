@@ -23,7 +23,7 @@ Welcome to ColumbiaJS
 > If you want to improve, be content to be thought foolish and stupid. ― Epictetus
 
 
->The actual process of self-improvement is initially a matter of consciously slowing down one's thought processes to allow for reflection prior to assent. “Impression, wait for me a little. Let me see what you are, and what you represent” (2.18.24). As the habit of screening impressions becomes established, correct responses will begin to come automatically. Yet constant vigilance is still required, to guard against backsliding (4.3). One can never rely solely on habituation.
+> The actual process of self-improvement is initially a matter of consciously slowing down one's thought processes to allow for reflection prior to assent. “Impression, wait for me a little. Let me see what you are, and what you represent” (2.18.24). As the habit of screening impressions becomes established, correct responses will begin to come automatically. Yet constant vigilance is still required, to guard against backsliding (4.3). One can never rely solely on habituation.
 
 
 ## JavaScript Style
