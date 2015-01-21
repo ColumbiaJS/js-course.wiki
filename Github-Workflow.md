@@ -1,5 +1,8 @@
 First, make sure you're up on git.
 
+Then, make sure you understand the Github Workflow.  You're going to need it for your team project.
+
+Then take a look at this:
 
 Git Commit Message Conventions.  All commits must follow the [conventional-changelog commit conventions](https://github.com/ajoslin/conventional-changelog/blob/master/CONVENTIONS.md).  *I promise doing so will be worth your while.*
 
