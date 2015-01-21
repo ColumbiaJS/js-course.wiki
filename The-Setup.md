@@ -1,24 +1,31 @@
-Setup git.
-Setup a github account (ask for an educational account so you can get some extra repos).
-Optionally, use the setup to setup your mac.
-Learn about dotfiles.
-Learn vim.
-If you're on a mac, get homebrew.
+First, consider using [laptop](https://github.com/thoughtbot/laptop) if you haven't already - it will setup a whole bunch of this for you
 
-1. Install [Node.js](http://nodejs.org/) (Node.js® is a platform built on Chrome's JavaScript runtime for easily building fast, scalable network applications. Node.js uses an event-driven, non-blocking I/O model that makes it lightweight and efficient, perfect for data-intensive real-time applications that run across distributed devices.)  Please note, you can install npm with curl using `curl -L https://npmjs.com/install.sh | sh` but you may have to setup the path and other configuration variables.  [See the README for more on this](https://github.com/npm/npm).
-2. Make sure Node.js has been installed by running `$ node -v`
-3. Make sure NPM is also installed (it now comes bundled with node) `$ npm -v`
+1. Setup git.
+2. If you're not on Github, sign up for Github (ask for an educational account so you can get some extra repos).
+3. Get [hub](https://github.com/github/hub) - the command-line wrapper for git: http://hub.github.com/
+4. Install [Node.js](http://nodejs.org/) (Node.js® is a platform built on Chrome's JavaScript runtime for easily building fast, scalable network applications. Node.js uses an event-driven, non-blocking I/O model that makes it lightweight and efficient, perfect for data-intensive real-time applications that run across distributed devices.)  Please note, you can install npm with curl using `curl -L https://npmjs.com/install.sh | sh` but you may have to setup the path and other configuration variables.  [See the README for more on this](https://github.com/npm/npm).
+5. Make sure Node.js has been installed by running `$ node -v`
+6. Make sure NPM is also installed (it now comes bundled with node) `$ npm -v`
   * You can now run the Node REPL (read-eval-print loop) by running `$ node`
-4. Make sure MongoDB is installed and mongod is running.
-4. Install grunt globally using `$ npm install -g grunt-cli`
-5. Install bower globally using `$ npm install -g bower`
-6. Install yeoman `$ npm install -g yo`
-7. Install some angular seed projects: `$ npm install -g generator-angular-fullstack` [AngularJS Full-Stack generator](https://github.com/DaftMonk/generator-angular-fullstack)
+7. Install grunt globally using `$ npm install -g grunt-cli`
+8 Install bower globally using `$ npm install -g bower`
+9. Install yeoman `$ npm install -g yo`
+10. Install some angular seed projects: `$ npm install -g generator-angular-fullstack` [AngularJS Full-Stack generator](https://github.com/DaftMonk/generator-angular-fullstack)
+11. Create a directory `$ mkdir my-new-project && cd $_`
+12. Run yo angular-fullstack `$ yo angular-fullstack [app-name]`
+13. Create a git repo with a README
+14. Create a package.json file with `$ npm init`
 
-7. Create a directory `$ mkdir my-new-project && cd $_`
-8. Run yo angular-fullstack `$ yo angular-fullstack [app-name]`
-7. Create a git repo with a README
-8. Create a package.json file with `$ npm init`
+This week:
+1. Install homebrew
+2. Install mongodb with homebrew
+3. Make sure MongoDB is installed and you can run mongod (you will have to do this under sudo)
+
+Optionally:
+1. use the setup to setup your mac.
+2. Learn about dotfiles.
+3. Learn vim.
+4. Get [rcm (rc file (dotfile) management)](https://github.com/thoughtbot/rcm)
 
 
 [[ https://i.cloudup.com/bDkmXyEmr5.png | height=80px | alt=Grunt]]
