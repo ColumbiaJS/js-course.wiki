@@ -16,7 +16,7 @@ First, consider using [laptop](https://github.com/thoughtbot/laptop) if you have
 13. Make sure MongoDB is installed and you can run mongod (you will have to do this under sudo)
 
 #### If you've gotten hub, create a new project locally and on Github with
----------------------------------------------------------------------------
+====================================================================================
 
 ```sh
 $ mcd js // mcd is a shortcut command for mkdir [dirName] && cd [dirName]
@@ -28,7 +28,7 @@ $ hub push origin master
 ```
 
 #### Otherwise
---------------
+==============
 1. Create a directory `$ mkdir my-new-project && cd $_`
 2. Run yo angular-fullstack `$ yo angular-fullstack [app-name]`
 3. Create a git repo with a README
