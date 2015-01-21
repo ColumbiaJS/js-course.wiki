@@ -1,5 +1,6 @@
 <!-- MarkdownTOC depth=0 -->
 
+- [Some Epictetus to Live By](#some-epictetus-to-live-by)
 - [JavaScript Style](#javascript-style)
 - [Books](#books)
   - [Read First:](#read-first)
@@ -10,11 +11,19 @@
 - [NPM](#npm)
 - [Useful NPM packages:](#useful-npm-packages)
   - [Server Frameworks](#server-frameworks)
+- [One More Quote to Live By](#one-more-quote-to-live-by)
 
 <!-- /MarkdownTOC -->
 
 
-Welcome to the js-course wiki!
+Welcome to ColumbiaJS
+
+## Some Epictetus to Live By
+
+> If you want to improve, be content to be thought foolish and stupid. ― Epictetus
+
+>The actual process of self-improvement is initially a matter of consciously slowing down one's thought processes to allow for reflection prior to assent. “Impression, wait for me a little. Let me see what you are, and what you represent” (2.18.24). As the habit of screening impressions becomes established, correct responses will begin to come automatically. Yet constant vigilance is still required, to guard against backsliding (4.3). One can never rely solely on habituation.
+
 
 ## JavaScript Style
 
@@ -148,3 +157,10 @@ Databases:
 
 Testing Frameworks:
 [mocha](https://github.com/mochajs/mocha) - simple, flexible, fun test framework
+
+## One More Quote to Live By
+
+
+
+> How long are you going to wait before you demand the best for yourself and in no instance bypass the discriminations of reason? You have been given the principles that you ought to endorse, and you have endorsed them. What kind of teacher, then, are you still waiting for in order to refer your self-improvement to him? You are no longer a boy, but a full-grown man. If you are careless and lazy now and keep putting things off and always deferring the day after which you will attend to yourself, you will not notice that you are making no progress, but you will live and die as someone quite ordinary.
+> From now on, then, resolve to live as a grown-up who is making progress, and make whatever you think best a law that you never set aside. And whenever you encounter anything that is difficult or pleasurable, or highly or lowly regarded, remember that the contest is now: you are at the Olympic Games, you cannot wait any longer, and that your progress is wrecked or preserved by a single day and a single event. That is how Socrates fulfilled himself by attending to nothing except reason in everything he encountered. And you, although you are not yet a Socrates, should live as someone who at least wants to be a Socrates. ― Epictetus
