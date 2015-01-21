@@ -1,6 +1,6 @@
 First, consider using [laptop](https://github.com/thoughtbot/laptop) if you haven't already - it will setup a whole bunch of this for you
 
-1. Setup git. Refer to [Jae's excellent tutorial](http://www.cs.columbia.edu/~jae/3157/files/git-tutorial.pdf)
+1. Setup git. Refer to [Jae's excellent tutorial](http://www.cs.columbia.edu/~jae/3157/files/git-tutorial.pdf) and [the accompanying recitation](https://github.com/serenasimkus/cs3157-recitations/blob/master/recitation-3.md)
 2. If you're not on Github, sign up for Github (ask for an educational account so you can get some extra repos).
 3. Get [hub](https://github.com/github/hub) - the command-line wrapper for git: http://hub.github.com/
 4. Install [Node.js](http://nodejs.org/) (Node.js® is a platform built on Chrome's JavaScript runtime for easily building fast, scalable network applications. Node.js uses an event-driven, non-blocking I/O model that makes it lightweight and efficient, perfect for data-intensive real-time applications that run across distributed devices.)  Please note, you can install npm with curl using `curl -L https://npmjs.com/install.sh | sh` but you may have to setup the path and other configuration variables.  [See the README for more on this](https://github.com/npm/npm).
