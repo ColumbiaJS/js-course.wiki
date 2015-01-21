@@ -26,13 +26,15 @@ $ hub create [optional_organization_name]/[repo_name] -d "[repo_description]"
 $ hub push origin master
 ```
 
-## Otherwise:
+Otherwise
+=========
 1. Create a directory `$ mkdir my-new-project && cd $_`
 2. Run yo angular-fullstack `$ yo angular-fullstack [app-name]`
 3. Create a git repo with a README
 4. Create a package.json file with `$ npm init`
 
-Optionally:
+Optionally
+----------
 1. use the setup to setup your mac.
 2. Learn about dotfiles.
 3. Learn vim.
