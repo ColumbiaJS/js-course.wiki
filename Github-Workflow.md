@@ -1,6 +1,6 @@
 First, make sure you're up on git.
 
-Then, make sure you understand the Github Workflow.  You're going to need it for your team project.
+Then, make sure you understand [the Github Flow](https://guides.github.com/introduction/flow/index.html).  You're going to need it for your team project.
 
 Then take a look at this:
 
