@@ -1,6 +1,14 @@
 Welcome to the js-course wiki!
 
+## JavaScript Style
 
+[JSHint](https://github.com/jshint/jshint/) will be the primary enforcer of JavaScript coding conventions in this course, but as we get deeper into the language, we'll also start to look at the two style guides below to give us more detailed guidance. JSHint will be run whenever you save out your files (I'll provide you with seed projects that already have the tooling you need all set up and ready to go, but I'll also spend some time introducing you to JavaScript's most popular build tools).
+
+Refer to the [Google JavaScript Style Guide](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml) as a general guide.  I will disagree with it on some points as we get deeper into the language, but we'll take it as a nice baseline.
+
+Once we start to work with more advanced code, we'll start to adhere more closely to [John Papa's AngularJS Style Guide](https://github.com/johnpapa/angularjs-styleguide) in terms of how we write our code (even outside of Angular).
+
+ 
 ## Resources
 
 [awesome-javascript](https://github.com/sorrycc/awesome-javascript) - A collection of awesome browser-side JavaScript libraries, resources, and shiny things.
