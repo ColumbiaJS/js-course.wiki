@@ -1,3 +1,15 @@
+<!-- MarkdownTOC depth=0 -->
+
+- [JavaScript Style](#javascript-style)
+- [Resources](#resources)
+  - [Editors and IDEs:](#editors-and-ides)
+- [NPM](#npm)
+- [Useful NPM packages:](#useful-npm-packages)
+  - [Server Frameworks](#server-frameworks)
+
+<!-- /MarkdownTOC -->
+
+
 Welcome to the js-course wiki!
 
 ## JavaScript Style
@@ -8,7 +20,7 @@ Refer to the [Google JavaScript Style Guide](http://google-styleguide.googlecode
 
 Once we start to work with more advanced code, we'll start to adhere more closely to [John Papa's AngularJS Style Guide](https://github.com/johnpapa/angularjs-styleguide) in terms of how we write our code (even outside of Angular).
 
- 
+
 ## Resources
 
 [awesome-javascript](https://github.com/sorrycc/awesome-javascript) - A collection of awesome browser-side JavaScript libraries, resources, and shiny things.
@@ -70,7 +82,7 @@ Command Line:
 OS X application management:
 * [homebrew - The missing package manager for OS X](brew.sh) - on github at https://github.com/Homebrew/homebrew:
   Install Homebrew with ```$ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"``` then ```$ brew install node``` if you want to manage node through homebrew
-* [homebrew-cask](https://github.com/caskroom/homebrew-cask) - A CLI workflow for the administration of Mac applications distributed as binaries 
+* [homebrew-cask](https://github.com/caskroom/homebrew-cask) - A CLI workflow for the administration of Mac applications distributed as binaries
 http://caskroom.io
 
 Databases:
@@ -85,7 +97,7 @@ Databases:
 
 ## Useful NPM packages:
 * [Commander.js - node.js command-line interfaces made easy](https://github.com/tj/commander.js)
-* [lodash - A utility library delivering consistency, modularity, performance, & extras. 
+* [lodash - A utility library delivering consistency, modularity, performance, & extras.
 ](https://lodash.com/) - https://github.com/lodash/lodash
 * [request - Simplified HTTP request client.](https://github.com/request/request)
 * [q - A library for promises (CommonJS/Promises/A,B,D)](https://github.com/kriskowal/q)
