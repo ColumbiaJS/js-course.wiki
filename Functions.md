@@ -33,7 +33,7 @@ var add = function namedAddFunction(a, b) {
 
 Since functions can be passed around in the same way that other values can be passed around in JavaScript, we can just assign functions to variables as we see fit.
 
-Let's build a calculator from the ground up, starting with each of the functions we might need:
+Let's build a calculator from the ground up, starting with a few of the functions we might need:
 
 ```js
 function add(a, b) { return a + b; }
