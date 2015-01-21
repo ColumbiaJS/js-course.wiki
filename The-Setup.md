@@ -15,11 +15,9 @@ First, consider using [laptop](https://github.com/thoughtbot/laptop) if you have
 12. Run yo angular-fullstack `$ yo angular-fullstack [app-name]`
 13. Create a git repo with a README
 14. Create a package.json file with `$ npm init`
-
-This week:
-1. Install homebrew
-2. Install mongodb with homebrew
-3. Make sure MongoDB is installed and you can run mongod (you will have to do this under sudo)
+15. Install homebrew
+16. Install mongodb with homebrew
+17. Make sure MongoDB is installed and you can run mongod (you will have to do this under sudo)
 
 Optionally:
 1. use the setup to setup your mac.
