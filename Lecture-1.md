@@ -22,6 +22,27 @@ Triple equals does "the right thing" in all situations with the notable exceptio
 
 ## JavaScript does not have block scope
 
+Great, what does that mean?
+
 Block scope means that variables are valid inside of the block in which they occur or inside of any nested block, and not outside of it.  This is not the case in JavaScript.
 
 In JavaScript, variables are declared at the top of the function in which they are declared, no matter where you declare them.
+
+## Closures
+
+Like objects, closures are a mechanism for containing state. In JavaScript, a closure is created whenever a function accesses a variable defined outside the immediate function scope. It’s easy to create closures: Simply define a function inside another function, and expose the inner function, either by returning it, or passing it into another function. The variables used by the inner function will be available to it, even after the outer function has finished running.
+You can use closures to create data privacy in JavaScript using a factory function:
+
+```js
+var counter = function counter() {
+ var count = 0;
+ return {
+   getCount: function getCount() {
+     return count;
+   },
+   increment: function increment() {
+     count += 1;
+   }
+ };
+};
+```
