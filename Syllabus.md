@@ -1,6 +1,5 @@
 <!-- MarkdownTOC depth=0 -->
 
-- [Some Quotes to Live By](#some-quotes-to-live-by)
 - [Week 1: JavaScript Fundamentals](#week-1-javascript-fundamentals)
 - [Week 2:](#week-2)
 - [OPTIONAL ALL-DAY INTENSIVE WORKSHOP ON Angular.js and Node.js](#optional-all-day-intensive-workshop-on-angularjs-and-nodejs)
@@ -11,12 +10,6 @@
 - [Week 6:](#week-6)
 
 <!-- /MarkdownTOC -->
-
-## Some Quotes to Live By
-
-> If you want to improve, be content to be thought foolish and stupid. ― Epictetus
-
->The actual process of self-improvement is initially a matter of consciously slowing down one's thought processes to allow for reflection prior to assent. “Impression, wait for me a little. Let me see what you are, and what you represent” (2.18.24). As the habit of screening impressions becomes established, correct responses will begin to come automatically. Yet constant vigilance is still required, to guard against backsliding (4.3). One can never rely solely on habituation.
 
 
 This course is a thorough introduction to the Javascript programming language.  It assumes knowledge of at least one programming language.
