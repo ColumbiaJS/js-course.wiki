@@ -15,8 +15,7 @@ First, consider using [laptop](https://github.com/thoughtbot/laptop) if you have
 12. Install mongodb with homebrew
 13. Make sure MongoDB is installed and you can run mongod (you will have to do this under sudo)
 
-### If you've gotten hub, create a new project locally and on Github with
-====================================================================================
+#### If you've gotten hub, create a new project locally and on Github with
 
 ```sh
 $ mcd js // mcd is a shortcut command for mkdir [dirName] && cd [dirName]
@@ -27,15 +26,15 @@ $ hub create [optional_organization_name]/[repo_name] -d "[repo_description]"
 $ hub push origin master
 ```
 
-### Otherwise
-==============
+#### Otherwise
+
 1. Create a directory `$ mkdir my-new-project && cd $_`
 2. Run yo angular-fullstack `$ yo angular-fullstack [app-name]`
 3. Create a git repo with a README
 4. Create a package.json file with `$ npm init`
 
-### Optionally
----------------
+#### Optionally
+
 1. use the setup to setup your mac.
 2. Learn about dotfiles.
 3. Learn vim.
