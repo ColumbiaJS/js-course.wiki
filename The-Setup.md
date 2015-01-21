@@ -11,13 +11,26 @@ First, consider using [laptop](https://github.com/thoughtbot/laptop) if you have
 8 Install bower globally using `$ npm install -g bower`
 9. Install yeoman `$ npm install -g yo`
 10. Install some angular seed projects: `$ npm install -g generator-angular-fullstack` [AngularJS Full-Stack generator](https://github.com/DaftMonk/generator-angular-fullstack)
-11. Create a directory `$ mkdir my-new-project && cd $_`
-12. Run yo angular-fullstack `$ yo angular-fullstack [app-name]`
-13. Create a git repo with a README
-14. Create a package.json file with `$ npm init`
-15. Install homebrew
-16. Install mongodb with homebrew
-17. Make sure MongoDB is installed and you can run mongod (you will have to do this under sudo)
+11. Install homebrew
+12. Install mongodb with homebrew
+13. Make sure MongoDB is installed and you can run mongod (you will have to do this under sudo)
+
+## If you've gotten hub, create a new project locally and on Github with:
+
+```sh
+$ mcd js // mcd is a shortcut command for mkdir [dirName] && cd [dirName]
+$ hub init
+$ touch README.md
+$ hub add . && hub commit -m "initial commit"
+$ hub create [optional_organization_name]/[repo_name] -d "[repo_description]"
+$ hub push origin master
+```
+
+## Otherwise:
+1. Create a directory `$ mkdir my-new-project && cd $_`
+2. Run yo angular-fullstack `$ yo angular-fullstack [app-name]`
+3. Create a git repo with a README
+4. Create a package.json file with `$ npm init`
 
 Optionally:
 1. use the setup to setup your mac.
