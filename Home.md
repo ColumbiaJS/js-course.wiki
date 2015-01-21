@@ -1,6 +1,10 @@
 <!-- MarkdownTOC depth=0 -->
 
 - [JavaScript Style](#javascript-style)
+- [Books](#books)
+  - [Read First:](#read-first)
+  - [Then Read:](#then-read)
+  - [For JavaScript Development Also Read:](#for-javascript-development-also-read)
 - [Resources](#resources)
   - [Editors and IDEs:](#editors-and-ides)
 - [NPM](#npm)
@@ -20,8 +24,29 @@ Refer to the [Google JavaScript Style Guide](http://google-styleguide.googlecode
 
 Once we start to work with more advanced code, we'll start to adhere more closely to [John Papa's AngularJS Style Guide](https://github.com/johnpapa/angularjs-styleguide) in terms of how we write our code (even outside of Angular).
 
+## Books
 
-## Resources
+##### Read First:
+[Object-Oriented JavaScript](http://www.amazon.com/Object-Oriented-JavaScript-high-quality-applications-libraries/dp/1847194141) - Stoyan Stefanov
+
+##### Then Read:
+[Learning JavaScript Design Patterns](http://addyosmani.com/resources/essentialjsdesignpatterns/book/) - Addy Osmani
+[You Don't Know JS: Scope and Closures](https://github.com/getify/You-Dont-Know-JS) - Kyle Simpson
+[You Don't Know JS: this and Object Prototypes](https://github.com/getify/You-Dont-Know-JS) - Kyle Simpson
+
+##### For JavaScript Development Also Read:
+[Mastering AngularJS Directives](https://www.packtpub.com/application-development/mastering-angularjs-directives)
+[Mongoose for Application Development](https://www.packtpub.com/web-development/mongoose-application-development)
+[Node Cookbook](https://www.packtpub.com/web-development/node-cookbook-second-edition)
+[Build Your Own AngularJS](http://teropa.info/build-your-own-angular)
+[Mastering Grunt](https://www.packtpub.com/web-development/mastering-grunt)
+[ng-book](https://www.ng-book.com/)
+[Mastering Web Application Development with AngularJS](https://www.packtpub.com/web-development/mastering-web-application-development-angularjs)
+[Advanced Express Web Application Development](https://www.packtpub.com/web-development/advanced-express-web-application-development)
+[Node.js the Right Way: Practical, Server-Side JavaScript That Scales](https://pragprog.com/book/jwnode/node-js-the-right-way)
+
+
+## Other Resources
 
 [awesome-javascript](https://github.com/sorrycc/awesome-javascript) - A collection of awesome browser-side JavaScript libraries, resources, and shiny things.
 
