@@ -1,7 +1,7 @@
 First, make sure you're up on git.
 
 
-Git Commit Message Conventions.  All commits must follow the [conventional-changelog commit conventions](https://github.com/ajoslin/conventional-changelog/blob/master/CONVENTIONS.md)
+Git Commit Message Conventions.  All commits must follow the [conventional-changelog commit conventions](https://github.com/ajoslin/conventional-changelog/blob/master/CONVENTIONS.md).  ###### I promise doing so will be worth your while.
 
 For more information about these conventions and there motivation, see the AngularJS Git Commit Message Conventions: https://docs.google.com/document/d/1QrDFcIiPjSLDn3EL15IJygNPiHORgU1_OOAqWjiDU5Y/edit
 
