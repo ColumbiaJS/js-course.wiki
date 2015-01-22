@@ -56,10 +56,69 @@ function Calculator() {
   this.multiply = function(a, b) { return a * b; };
 }
 
+var calc = new Calculator(); // create a new calculator object
+
+calc.add(3,2));       // this will equal 5
+calc.subtract(3,2));  // this will equal 1
+calc.divide(3,2));    // this will equal 1.5
+calc.multiply(3,2));  // this will equal 6
+```
+
+In JavaScript, when we use the new keyword with a function to create a new object, this object's prototype is set to that function's prototype, so another way to accomplish the same thing would be to add our calculating "methods" to the Calculator function's prototype:
+
+```js
+function Calculator() {}              // here our function definition is empty
+
+// we use the calculator prototype to add the desired functionality to Calculator
+Calculator.prototype.add = function(a, b) { return a + b; };
+Calculator.prototype.subtract = function(a, b) { return a - b; };
+Calculator.prototype.divide = function(a, b) { return a / b; };
+Calculator.prototype.multiply = function(a, b) { return a * b; };
+
+// and everything will now work exactly the same way as before
 var calc = new Calculator();
 
-calc.add(3,2));  // this will equal 5
+calc.add(3,2));       // this will equal 5
 calc.subtract(3,2));  // this will equal 1
-calc.divide(3,2));  // this will equal 1.5
+calc.divide(3,2));    // this will equal 1.5
 calc.multiply(3,2));  // this will equal 6
+```
+
+Ok, great, well then what's the difference?  One difference is that a function's prototype has access to that function's `this` property, but it doesn't have access to variables set inside the function itself.  Let me show you what I mean.  Consider the case where we want our Calculator function to store the last result calculated.  How can we do this?
+
+```js
+function Calculator() {
+  this.lastResult = null;
+  // notice that whenever we use more than one line we keep the
+  // opening braces on the right and start indented on the next line
+  this.add = function(a, b) {
+    var result = a + b;
+    this.lastResult = result;
+    return result;
+  }; // notice the ;
+  this.subtract = function(a, b) {
+    this.lastResult = a - b; // we could also just set last result
+                             // immediately and return it
+    return this.lastResult;
+  };
+  this.divide = function(a, b) {
+    // we could even set this.lastResult in our return but this is
+    // much less clear
+    return this.lastResult = a / b;
+  };
+  // and making it one line makes it even less clear!
+  this.multiply = function(a, b) { return this.lastResult = a * b; };
+}  // no ; here
+
+var calc = new Calculator();
+
+calc.lastResult;     // null
+calc.add(3,2));      // 5
+calc.lastResult;     // 5
+calc.subtract(3,2)); // 1
+calc.lastResult;     // 1
+calc.divide(3,2);    // 1.5
+calc.lastResult;     // 1.5
+calc.multiply(3,2);  // 6
+calc.lastResult;     // 6
 ```
