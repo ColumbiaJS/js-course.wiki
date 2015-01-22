@@ -122,3 +122,116 @@ calc.lastResult;     // 1.5
 calc.multiply(3,2);  // 6
 calc.lastResult;     // 6
 ```
+
+We could also set the lastResult variable using `this`, as above, and then access it in our function's prototype:
+
+```js
+function Calculator() {
+  this.lastResult = null;
+}
+
+Calculator.prototype.add = function(a, b) {
+  var result = a + b;
+  this.lastResult = result;
+  return result;
+};
+Calculator.prototype.subtract = function(a, b) {
+  this.lastResult = a - b;
+  return this.lastResult;
+};
+Calculator.prototype.divide = function(a, b) {
+  this.lastResult = a / b;
+  return this.lastResult;
+};
+Calculator.prototype.multiply = function(a, b) {
+  this.lastResult = a * b;
+  return this.lastResult
+};
+
+var calc = new Calculator();
+
+calc.lastResult;     // null
+calc.add(3,2));      // 5
+calc.lastResult;     // 5
+calc.subtract(3,2)); // 1
+calc.lastResult;     // 1
+calc.divide(3,2);    // 1.5
+calc.lastResult;     // 1.5
+calc.multiply(3,2);  // 6
+calc.lastResult;     // 6
+```
+
+This works exactly the same way as before.
+
+
+We could also keep track of the lastResult using a variable set inside the Calculator function and then access that variable from outside the function using a getter function:
+
+```js
+function Calculator() {
+  var lastResult = null; // this variable is not a property of the
+                         // object returned from new Calculator()
+                         // so we cannot access it from outside the
+                         // function
+
+  // we need to use an accessor function like this to get it
+  this.getLastResult = function () { return lastResult; };
+  this.add = function(a, b) {
+    var result = a + b;
+    lastResult = result; // we no longer use this to set lastResult,
+    return result;
+  }; // notice the ;
+  this.subtract = function(a, b) {
+    lastResult = a - b; // we could also just set last result
+                             // immediately and return it
+    return lastResult;
+  };
+  this.divide = function(a, b) {
+    // we could even set lastResult in our return but this is
+    // much less clear
+    return lastResult = a / b;
+  };
+  // and making it one line makes it even less clear!
+  this.multiply = function(a, b) { return lastResult = a * b; };
+}  // no ; here
+
+var calc = new Calculator();
+
+calc.getLastResult();  // null
+calc.add(3,2);         // 5
+calc.getLastResult();  // 5
+calc.subtract(3,2);    // 1
+calc.getLastResult();  // 1
+calc.divide(3,2);      // 1.5
+calc.getLastResult();  // 1.5
+calc.multiply(3,2);    // 6
+calc.getLastResult();  // 6
+```
+
+In other words, here we no longer have a `calc.lastResult` property available to us, since the lastResult is not set on `this` but is instead a simple variable inside of the function's scope.  The only way to access is to provide a function that is set on the function's this property and use that function, `getLastResult()`, to get the value of the lastResult variable.
+
+Doing it this way has the advantage of "hiding" that value from the user so that they can't change the value of lastResult (either accidentally or intentionally) except by using one of the calculator's functions, they can only ask for its value.  This won't work, however, if we try to use the prototype property to set up the functionality we need:
+
+```js
+function Calculator() {
+  var lastResult = null; // this variable is not accessible outside
+                         // this function
+}
+
+// NONE OF THESE FUNCTIONS WILL WORK, SINCE THEY ONLY HAVE ACCESS
+// TO PROPERTIES OF THE CALCULATOR FUNCTION (ACCESSED BY this)
+// AND NOT TO VARIABLES STORED WITHIN THE FUNCTION ITSELF
+Calculator.prototype.getLastResult = function() {
+  return lastResult; // this causes an error at compile time
+};
+Calculator.prototype.add = function(a, b) {
+  var result = a + b;
+  lastResult = result;
+  return result;
+};
+
+// we can no longer create a new Calculator objects without causing a
+// reference error (lastResult is not defined)
+// var calc = new Calculator();
+```
+
+
