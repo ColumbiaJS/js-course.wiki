@@ -41,3 +41,25 @@ function subtract(a, b) { return a - b; }
 function divide(a, b) { return a / b; }
 function multiply(a, b) { return a * b; }
 ```
+
+Now what if we wanted to store these functions in some kind of calculator object?  In many languages, this is where we would want to create a Calculator class, but not in JavaScript.  In JavaScript there are several ways to do this.  One way is to create a Calculator function with properties to functions used to carry out the desired computations.  Here we use `this` to refer to the Calculator object that has been created and `new Calculator()` to create a new calculator object.
+
+```js
+// when we declare a function by beginning with the function keyword,
+// we don't use a semicolon at the end of the function definition
+// at all other times we do
+function Calculator() {
+  this.lastResult = null; // notice the ;
+  this.add = function(a, b) { return a + b; }; // notice the ;
+  this.subtract = function(a, b) { return a - b; };
+  this.divide = function(a, b) { return a / b; };
+  this.multiply = function(a, b) { return a * b; };
+}
+
+var calc = new Calculator();
+
+calc.add(3,2));  // this will equal 5
+calc.subtract(3,2));  // this will equal 1
+calc.divide(3,2));  // this will equal 1.5
+calc.multiply(3,2));  // this will equal 6
+```
