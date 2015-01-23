@@ -12,7 +12,7 @@ First, consider using [laptop](https://github.com/thoughtbot/laptop) if you have
 9. Install yeoman `$ npm install -g yo`
 10. Install some angular seed projects: `$ npm install -g generator-angular-fullstack` [AngularJS Full-Stack generator](https://github.com/DaftMonk/generator-angular-fullstack)
 11. Install homebrew
-12. Install mongodb with homebrew
+12. Install mongodb with homebrew.  After installing, you may need to run `$ mkdir -p /data/db` to create the directory mongo will use for its databases.  You should then be able to run mongo using `$ sudo mongod`.
 13. Make sure MongoDB is installed and you can run mongod (you will have to do this under sudo)
 
 #### If you've gotten hub, create a new project locally and on Github with
