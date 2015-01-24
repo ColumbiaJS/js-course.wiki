@@ -1,4 +1,4 @@
-First, make sure you're up on git.
+First, make sure you're up on git. Refer to [Jae's excellent tutorial](http://www.cs.columbia.edu/~jae/3157/files/git-tutorial.pdf) and [the accompanying recitation](https://github.com/serenasimkus/cs3157-recitations/blob/master/recitation-3.md) if you need somewhere to get started.  Github also has some excellent getting started tutorials: https://help.github.com/articles/set-up-git/
 
 Then, make sure you understand [the Github Flow](https://guides.github.com/introduction/flow/index.html).  You're going to need it for your team project.
 
