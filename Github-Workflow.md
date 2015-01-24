@@ -4,7 +4,7 @@ Then, make sure you understand [the Github Flow](https://guides.github.com/intro
 
 Then take a look at this:
 
-Git Commit Message Conventions.  All commits must follow the [conventional-changelog commit conventions](https://github.com/ajoslin/conventional-changelog/blob/master/CONVENTIONS.md).  *I promise doing so will be worth your while.*
+Git Commit Message Conventions.  All commits must follow the [conventional-changelog commit conventions](https://github.com/ajoslin/conventional-changelog/blob/master/CONVENTIONS.md).  *I promise doing so will be worth your while.*  (You don't have to do this for the first homework).  You may also use build in addition to the other 7 allowed types to refer to plugins, tools, dotfiles, configuration, etc. that contribute to a project's infrastructure, tooling, or setup, but that is not a feature of the project itself. Google uses the word chore for this, but I feel that chore seems to refer more to a maintenance task, and doesn't quite give tooling and DevOps stuff the credit it deserves.
 
 For more information about these conventions and there motivation, see the AngularJS Git Commit Message Conventions: https://docs.google.com/document/d/1QrDFcIiPjSLDn3EL15IJygNPiHORgU1_OOAqWjiDU5Y/edit
 
