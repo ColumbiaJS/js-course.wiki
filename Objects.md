@@ -47,3 +47,5 @@ delete dog.name;          // this removes this property from the object
                           // you won't need this all that often
 console.log(dog.name);    // prints undefined
 ```
+
+Objects can inherit directly from other objects.
