@@ -42,11 +42,11 @@ Founder: Telepath.io
 
 ## Course Location and Info
 PROGRAMMING LANG: JAVASCRIPT
-Call Number: 15850 Points: 1   Textbook Information
-Day/Time: W 2:10pm-4:00pm Location: 825 Seeley W. Mudd Building
-Enrollment: 40 students (40 max) as of January 23, 2015 / Full
-Notes: DATES: 1/20 - 3/9/15
-Instructor: Lev D Brie
+Call Number: 15850
+Day/Time: W 2:10pm-4:00pm
+Location: 825 Seeley W. Mudd Building
+DATES: 1/20 - 3/9/15
+
 
 ## Office Hours
 Instructor:
