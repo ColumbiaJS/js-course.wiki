@@ -1,3 +1,5 @@
+[[◄ Back (The Basics)|The Basics]] `      ` [[Next (Objects) ►|Objects]]
+
 Now that we've reviewed the basic features of the JavaScript language, and saw some pretty complicated functions in class, let's take a step back and focus on creating some very simple, useful functions that we can keep as reference points as functions get more complicated.
 
 Functions can be created either with a function declaration or with a function expression.
