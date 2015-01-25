@@ -66,6 +66,7 @@ Refer to the [Google JavaScript Style Guide](http://google-styleguide.googlecode
 Once we start to work with more advanced code, we'll start to adhere more closely to [John Papa's AngularJS Style Guide](https://github.com/johnpapa/angularjs-styleguide) in terms of how we write our code (even outside of Angular).
 
 ## Books
+*Please note that you can get many of these books for free when you subscribe to either tutsplus.com ($90/year for a student membership, which quickly pays for itself in books) or to PacktPub directly, for the PacktPub books.*
 
 ##### Read First:
 * [Object-Oriented JavaScript](http://www.amazon.com/Object-Oriented-JavaScript-Edition-Stoyan-Stefanov/dp/1849693129/ref=dp_ob_title_bk) - Stoyan Stefanov
