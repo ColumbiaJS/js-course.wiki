@@ -2,6 +2,7 @@
 
 - [Some Epictetus to Live By](#some-epictetus-to-live-by)
 - [About Me](#about-me)
+- [Course Location and Info](#course-location-and-info)
 - [Office Hours](#office-hours)
 - [JavaScript Style](#javascript-style)
 - [Books](#books)
@@ -39,14 +40,22 @@ Did my undergrad here and at Stanford.  Did a Masters in France in linguistics a
 M.S. in C.S. from Columbia
 Founder: Telepath.io
 
+## Course Location and Info
+PROGRAMMING LANG: JAVASCRIPT
+Call Number: 15850 Points: 1   Textbook Information
+Day/Time: W 2:10pm-4:00pm Location: 825 Seeley W. Mudd Building
+Enrollment: 40 students (40 max) as of January 23, 2015 / Full
+Notes: DATES: 1/20 - 3/9/15
+Instructor: Lev D Brie
+
 ## Office Hours
 Instructor:
 Lev Brie
-Office Hours: Wed. 12-2, Room 457
+Office Hours: Wed. 10-2, CSB 457
 
 T.A.
 Morris Hopkins
-Office Hours: TBD, Tentatively Saturday
+Office Hours: Saturday, 10-2, 825 Mudd
 
 ## JavaScript Style
 
@@ -59,7 +68,7 @@ Once we start to work with more advanced code, we'll start to adhere more closel
 ## Books
 
 ##### Read First:
-* [Object-Oriented JavaScript](http://www.amazon.com/Object-Oriented-JavaScript-high-quality-applications-libraries/dp/1847194141) - Stoyan Stefanov
+* [Object-Oriented JavaScript](http://www.amazon.com/Object-Oriented-JavaScript-Edition-Stoyan-Stefanov/dp/1849693129/ref=dp_ob_title_bk) - Stoyan Stefanov
 
 ##### Then Read:
 * [Learning JavaScript Design Patterns](http://addyosmani.com/resources/essentialjsdesignpatterns/book/) - Addy Osmani
