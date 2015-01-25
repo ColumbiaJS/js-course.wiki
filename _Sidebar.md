@@ -1,13 +1,14 @@
-**In-Depth Guide**
-* [[State Manager|Home]]
-* [[Nested States & Nested Views]]
-* [[Multiple Named Views]]
-* [[URL Routing]]
-* [[The Components]]
-* [[Quick Reference]]
+**The Course**
+* [[Course Overview|Course Overview]]
+* [[Syllabus]]
+* [[Github Workflow]]
+* [[The Setup]]
 
-**Reference Docs**
-* [[API Reference|http://angular-ui.github.io/ui-router/site]]
-* [[Sample App|http://angular-ui.github.io/ui-router/sample]]
-* [[FAQ|Frequently Asked Questions]]
-* [[Blog Posts & Forks]]
+**JavaScript**
+* [[The Basics]]
+* [[Functions]]
+* [[Objects]]
+* [[Lecture 1]]
+
+**References**
+* [[API Reference on MDN|https://developer.mozilla.org/en-US/docs/Web/JavaScript]]
