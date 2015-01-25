@@ -1,3 +1,5 @@
+[[Next (Functions) ►|Functions]]
+
 <!-- MarkdownTOC depth=0 -->
 
 - [5 Primitive Data Types:](#5-primitive-data-types)
