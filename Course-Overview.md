@@ -1,4 +1,4 @@
-`                                                     ` [[Next (Syllabus) ►|Syllabus]]
+[[Next (Syllabus) ►|Syllabus]]
 
 <!-- MarkdownTOC depth=0 -->
 
