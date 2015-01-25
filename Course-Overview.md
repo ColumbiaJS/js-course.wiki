@@ -41,10 +41,10 @@ M.S. in C.S. from Columbia
 Founder: Telepath.io
 
 ## Course Location and Info
-PROGRAMMING LANG: JAVASCRIPT
-Call Number: 15850
-Day/Time: W 2:10pm-4:00pm
-Location: 825 Seeley W. Mudd Building
+PROGRAMMING LANG: JAVASCRIPT <br />
+Call Number: 15850 <br />
+Day/Time: W 2:10pm-4:00pm <br />
+Location: 825 Seeley W. Mudd Building <br />
 DATES: 1/20 - 3/9/15
 
 
