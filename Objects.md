@@ -1,3 +1,5 @@
+[[◄ Back (Functions)|Functions]]
+
 ### Objects
 
 JavaScript is an object-oriented language, but objects in JavaScript work quite differently than they do in other languages?
