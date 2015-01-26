@@ -52,8 +52,19 @@ $ hub push origin master
 [[ https://cldup.com/wpGXm1cWwB.png | height = 80px | alt=express]]
 [[ https://d21ii91i3y6o6h.cloudfront.net/gallery_images/from_proof/1647/small/1405586570/browserify-2-hexagon-sticker.png | height = 80px | alt=browserify]]
 [[ https://angularjs.org/img/AngularJS-large.png | height = 80px | alt=AngularJS]]
-[[ http://sequelizejs.com/images/logo.png | height = 80px]] 
+[[ http://sequelizejs.com/images/logo.png | height = 80px]]
 [[ http://3.bp.blogspot.com/-FyUpmcdzVUo/U0jcggP0lEI/AAAAAAAAR3c/5c7xie7hy8c/s1600/jshint.png | height = 80px]]
 
 http://sequelizejs.com/ [Sequelize is an easy-to-use multi sql dialect object-relationship-mapper for node.js. It currently supports MySQL, MariaDB, SQLite, PostgreSQL and MSSQL.](https://github.com/sequelize/sequelize | alt=Sequelize]]
-### A note on grunt vs. gulp
+
+### For Windows Users
+
+This course on Pluralsight, which is all about Mongo and Node, is done entirely on a Windows machine, and the second section, "Setting Up the Demo Application", goes through how to set up your machine in detail:
+
+http://www.pluralsight.com/courses/mongoose-for-nodejs-mongodb
+
+This course about WebStorm is also for Windows (although applies to Mac as well) and details the installation process on Windows.
+
+http://www.pluralsight.com/courses/webstorm-fundamentals
+
+[also see Issue 1](https://github.com/ColumbiaJS/js-course/issues/1)
