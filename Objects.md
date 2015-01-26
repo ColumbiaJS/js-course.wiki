@@ -32,14 +32,26 @@ var obj = {
 
 where obj is the name of the new object, each property is an identifier (either a name, a number, or a string literal), and each value is an expression whose value is assigned to the property.  For more on objects, see https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_Objects
 
-You can use dot or bracket notation to get or set the value of an object's property.
+You can use dot or bracket notation to get or set the value of an object's property. You can use these almost interchangably.  In the case where you want to resolve some value to a string in order to access a property rather than using the name of that property directly, you need to use bracket notation. The same goes for properties that are represented by strings with spaces in them (or any character other than letters, numbers, $, _ and a few others)[1]:
+
 
 ```js
+var holderForPropertyName = 'name';
 dog.name = 'Repl';
 console.log(dog.name);    // prints Repl
 dog['name'] = 'Knuthy';
 console.log(dog['name']); // prints Knuthy
+console.log(dog[holderForPropertyName]); // also prints Knuthy
 console.log(dog.name);    // also prints Knuthy
+// the following is valid but there is no way to use dot notation with it
+dog['favorite expression'] = 'bark'; // this is valid
+console.log(dog['favorite expression']); // prints dog
+/**
+ * BUT THIS WILL NOT WORK
+ * console.log(dog.holderForPropertyName); // no good
+ * You can't use dot notation to resolve the value of a variable
+ * to a property name
+ */
 ```
 
 You can delete an object property using the delete keyword:
@@ -50,4 +62,27 @@ delete dog.name;          // this removes this property from the object
 console.log(dog.name);    // prints undefined
 ```
 
+### Objects and Primitive Data Types
+
+As we mentioned, there are 5 primitive data types in JavaScript:
+
+* Boolean
+* Null
+* Undefined
+* Number
+* String
+* Symbol (new in ECMAScript 6, which will make 6)
+
+These primitive types define immutable values.  They cannot be changed.  When you change a String, for example, a new String is created.  All of these primitive types have equivalent representations as objects, and indeed JavaScript will automatically convert between the two so you can get the benefits of both without having to concern yourself with the details.  Because these primitives can be converted to objects automatically, they effectively have methods on them that you can call directly.  When you say `var stringPrimitive = 'this is a string';`, 'this is a string' is a String literal.  To create a String object you could then say `var stringObject = new String(stringPrimitive);` and you will have an String object.  But you don't need to do this.  When you say `'this is a string'.indexOf('t');`, JavaScript will convert the String literal into an object and call the indexOf method that is on that String object's prototype, along you to call indexOf directly without having to think about it. The end result is, Number, Boolean, String, Array, Date, RegExp, and Function are all objects in JavaScript.
+
 Objects can inherit directly from other objects.
+
+
+
+<a name="1"></a>Technically, starting with JavaScript 1.5, these are the legal characters for an identifier:
+
+A JavaScript identifier must start with a letter, underscore (_), or dollar sign ($); subsequent characters can also be digits (0-9). Because JavaScript is case sensitive, letters include the characters "A" through "Z" (uppercase) and the characters "a" through "z" (lowercase).
+
+Starting with JavaScript 1.5, you can use ISO 8859-1 or Unicode letters such as å and ü in identifiers. You can also use the \uXXXX Unicode escape sequences as characters in identifiers.
+
+[See the Values, variables, and literals MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Values,_variables,_and_literals)
