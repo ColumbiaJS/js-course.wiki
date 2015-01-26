@@ -11,7 +11,7 @@ function add(a, b) {
   var sum = a + b;
   console.log('The sum is ' + sum);
   return sum;
-} 
+}
 ```
 
 This is a function expression:
@@ -165,8 +165,7 @@ calc.lastResult;     // 6
 
 This works exactly the same way as before.
 
-
-We could also keep track of the lastResult using a variable set inside the Calculator function and then access that variable from outside the function using a getter function:
+Another way to achieve the same effect is to store the lastResult in a variable set inside the Calculator function and then access that variable from outside the function using a getter function:
 
 ```js
 function Calculator() {
@@ -209,7 +208,7 @@ calc.multiply(3,2);    // 6
 calc.getLastResult();  // 6
 ```
 
-In other words, here we no longer have a `calc.lastResult` property available to us, since the lastResult is not set on `this` but is instead a simple variable inside of the function's scope.  The only way to access is to provide a function that is set on the function's this property and use that function, `getLastResult()`, to get the value of the lastResult variable.
+In other words, here we no longer have a `calc.lastResult` property available to us, since the lastResult is not set on `this` but is instead a simple variable inside of the function's scope.  The only way to access it is to provide a function that is set on the function's `this` property and use that function, `getLastResult()`, to get the value of the lastResult variable.
 
 Doing it this way has the advantage of "hiding" that value from the user so that they can't change the value of lastResult (either accidentally or intentionally) except by using one of the calculator's functions, they can only ask for its value.  This won't work, however, if we try to use the prototype property to set up the functionality we need:
 
@@ -235,5 +234,3 @@ Calculator.prototype.add = function(a, b) {
 // reference error (lastResult is not defined)
 // var calc = new Calculator();
 ```
-
-
