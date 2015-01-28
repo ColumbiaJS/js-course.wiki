@@ -7,7 +7,7 @@ First, consider using [laptop](https://github.com/thoughtbot/laptop) if you have
 5. Make sure Node.js has been installed by running `$ node -v`
 6. Make sure NPM is also installed (it now comes bundled with node) `$ npm -v`
   * You can now run the Node REPL (read-eval-print loop) by running `$ node`
-  * If you are having issues with running npm and need to run `sudo` every time, as per [issue #5](https://github.com/ColumbiaJS/js-course/issues/5), running `$ sudo chown -R $USER ~/.npm` should fix it. If this doesn't work, you may also have to run `$ sudo chown -R $USER /usr/local/bin`.
+  * If you are having issues with running npm and need to run `sudo` every time, as per [issue #5](https://github.com/ColumbiaJS/js-course/issues/5), running `$ sudo chown -R $USER ~/.npm` should fix it. If this doesn't work, you may also have to run `$ sudo chown -R $USER /usr/local/bin`. Alternatively, you can install [nvm](https://github.com/creationix/nvm), which manages different versions of node and npm, and which should also fix this problem.
 7. Install grunt globally using `$ npm install -g grunt-cli`
 8. Install bower globally using `$ npm install -g bower`
 9. Install yeoman `$ npm install -g yo`
