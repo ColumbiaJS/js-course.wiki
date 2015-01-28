@@ -20,6 +20,7 @@
   - [Closure](#closure)
     - [Another couple quick examples of closure from the book:](#another-couple-quick-examples-of-closure-from-the-book)
   - [Anonymous Functions](#anonymous-functions)
+  - [Self-invoking functions](#self-invoking-functions)
 
 <!-- /MarkdownTOC -->
 
@@ -878,3 +879,35 @@ array.forEach(function (element, index, arr) {
 [ 1, 2, 3, 4, 5 ]
 */
 ```
+
+### Self-invoking functions
+
+Anonymous functions can be used to call a function right after defining it.  You've seen this already.  The code in every file you've seen so far has been surrounded by a self-invoking function, which takes the form:
+
+```js
+(function () {
+  // code to be executed immediately goes here
+})();
+```
+
+so:
+
+```js
+(function () {
+  console.log('I just invoked myself');
+})();
+```
+
+will log out 'I just invoked myself'.
+
+This is also known as an immediately-invoked function expression or IIFE and protects the code inside from polluting the global environment.  It also enables us to allow public access to variables and methods we wish to make public while retaining privacy for those we do not.  It can, and sometimes does (this used to be more common practice than it is today), take arguments.
+
+```js
+(function (name) {
+  var myName = name;
+  console.log('I am invoking myself and I am passing myself a name');
+  console.log(myName);
+})('Lev');
+```
+
+We'll see how important a role the IIFE plays soon when we discuss the module pattern.

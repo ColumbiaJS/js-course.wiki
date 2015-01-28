@@ -1,4 +1,15 @@
-[[◄ Back (Functions)|Functions]]
+[[◄ Back (Functions)|Functions]] `      ` [[Next (The Module Pattern) ►|The-Module-Pattern]]
+
+
+<!-- MarkdownTOC depth=0 -->
+
+- [Objects](#objects)
+- [Objects and Primitive Data Types](#objects-and-primitive-data-types)
+- [instanceof](#instanceof)
+- [Constructor functions that return objects](#constructor-functions-that-return-objects)
+- [Objects are passed by reference, not by value](#objects-are-passed-by-reference-not-by-value)
+
+<!-- /MarkdownTOC -->
 
 ### Objects
 
@@ -86,3 +97,70 @@ A JavaScript identifier must start with a letter, underscore (_), or dollar sign
 Starting with JavaScript 1.5, you can use ISO 8859-1 or Unicode letters such as å and ü in identifiers. You can also use the \uXXXX Unicode escape sequences as characters in identifiers.
 
 [See the Values, variables, and literals MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Values,_variables,_and_literals)
+
+### instanceof
+
+In Object-Oriented JavaScript, the author says that the **instanceof** operator is not used to test if an object was created with a specific constructor function, says, and that:
+
+```js
+function Calculator() {}
+var calc = new Calculator();
+var o = {};
+
+calc instanceof Calculator; // true
+calc instanceof Object;     // false
+typeof calc;                // 'object'
+o instanceof Object;        // true
+```
+
+This is not the case.  The instanceof operator tests whether an object has the prototype property of a given constructor anywhere in its prototype chain:
+
+```js
+function Calculator() {}
+var calc = new Calculator();
+var o = {};
+
+calc instanceof Calculator; // true
+// THIS WILL BE TRUE because Object is in calc's prototype chain
+calc instanceof Object;     // true
+typeof calc;                // 'object'
+o instanceof Object;        // true
+```
+
+### Constructor functions that return objects
+
+```js
+function ValueHolder(a, b) {
+  this.valueA = a;
+
+  return {
+    valueB: b
+  };
+}
+
+var holder = new ValueHolder('pigeons', 'dolphins');
+console.log(typeof holder.valueA); // undefined, pigeons are gone!
+console.log(holder.valueB);        // dolphins
+```
+
+When you return an object from a function, the default behavior of the constructor function is ignored and only that object is returned.  When this is the case, there is no reason to use the **new** keyword, since simply calling the function will return the very same thing.
+
+### Objects are passed by reference, not by value
+
+When you assign an object to a variable or pass it to a function, you are only passing a reference to the object:
+
+```js
+var surveyData = {
+  yeses: 23,
+  nos: 0
+};
+
+var dataCopy = surveyData; // this is still just surveyData!
+dataCopy.yeses;            // 23
+surveyData.yeses;          // 23
+dataCopy.yeses = 0;
+dataCopy.yeses;            // 0
+surveyData.yeses;          // 0 uh-oh, we just changed the original too
+```
+
+[[◄ Back (Functions)|Functions]] `      ` [[Next (The Module Pattern) ►|The-Module-Pattern]]
