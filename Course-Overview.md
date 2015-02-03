@@ -10,8 +10,7 @@
 - [Books](#books)
   - [Read First:](#read-first)
   - [Then Read:](#then-read)
-  - [For JavaScript Development Also Read:](#for-javascript-development-also-read)
-- [Other Resources](#other-resources)
+  - [For Additional Resources and Recommended Reading and Screenscasts Specific to the Final Project,](#visit the Resources wiki page|Resources)
   - [Editors and IDEs:](#editors-and-ides)
 - [NPM](#npm)
 - [Useful NPM packages:](#useful-npm-packages)
@@ -78,57 +77,7 @@ Once we start to work with more advanced code, we'll start to adhere more closel
 * [You Don't Know JS: Scope and Closures](https://github.com/getify/You-Dont-Know-JS) - Kyle Simpson
 * [You Don't Know JS: this and Object Prototypes](https://github.com/getify/You-Dont-Know-JS) - Kyle Simpson
 
-##### For JavaScript Development Also Read:
-* [Mastering AngularJS Directives](https://www.packtpub.com/application-development/mastering-angularjs-directives)
-* [Mongoose for Application Development](https://www.packtpub.com/web-development/mongoose-application-development)
-* [Node Cookbook](https://www.packtpub.com/web-development/node-cookbook-second-edition)
-* [Build Your Own AngularJS](http://teropa.info/build-your-own-angular)
-* [Mastering Grunt](https://www.packtpub.com/web-development/mastering-grunt)
-* [ng-book](https://www.ng-book.com/)
-* [Mastering Web Application Development with AngularJS](https://www.packtpub.com/web-development/mastering-web-application-development-angularjs)
-* [Advanced Express Web Application Development](https://www.packtpub.com/web-development/advanced-express-web-application-development)
-* [Node.js the Right Way: Practical, Server-Side JavaScript That Scales](https://pragprog.com/book/jwnode/node-js-the-right-way)
-
-
-## Other Resources
-
-[awesome-javascript](https://github.com/sorrycc/awesome-javascript) - A collection of awesome browser-side JavaScript libraries, resources, and shiny things.
-
-Pluralsight - Columbia Students can sign up for free [through Microsoft Dreamspark](https://pluralsight.com/training/offers/?cc=dreamspark):
-* [JavaScript from Scratch](http://www.pluralsight.com/courses/javascript-from-scratch)
-* [JavaScript Fundamentals for ES6](http://www.pluralsight.com/courses/javascript-fundamentals-es6)
-* [JavaScript the Good Parts](http://www.pluralsight.com/courses/javascript-good-parts)
-* [Testing Clientside JavaScript](http://www.pluralsight.com/courses/testing-javascript)
-* [JavaScript Design Patterns](http://www.pluralsight.com/courses/javascript-design-patterns)
-
-Angular-specific:
-* [AngularJS Fundamentals](http://www.pluralsight.com/courses/angularjs-fundamentals)
-* [Angular Best Practices](http://www.pluralsight.com/courses/angular-best-practices)
-* [Building AngularJS and Node.js Apps with the MEAN Stack ](http://www.pluralsight.com/courses/building-angularjs-nodejs-apps-mean)
-* [Testing AngularJS from Scratch](http://www.pluralsight.com/courses/testing-angularjs-from-scratch)
-* [AngularJS Patterns: Clean Code](http://www.pluralsight.com/courses/angularjs-patterns-clean-code)
-* [Continuous Integration and Deployment for AngularJS and Node.js](http://www.pluralsight.com/courses/continuous-integration-deployment-angularjs-nodejs)
-
-Other Important Frameworks/Libraries (React, D3, etc.):
-* [React Fundamentals](http://www.pluralsight.com/courses/react-fundamentals)
-* [D3.js Data Visualization Fundamentals](http://www.pluralsight.com/courses/d3js-data-visualization-fundamentals)
-
-Tooling:
-* [Introduction to Grunt](http://www.pluralsight.com/courses/grunt-introduction)
-* [Bower Fundamentals](http://www.pluralsight.com/courses/bower-fundamentals)
-* [Creating Apps with Angular, Node, and Token Authentication](http://www.pluralsight.com/courses/creating-apps-angular-node-token-authentication)
-* [What's New in Angular 1.3](http://www.pluralsight.com/courses/angular-1-3)
-
-Node:
-* [Introduction to Mongoose for Node.js and MongoDB](http://www.pluralsight.com/courses/mongoose-for-nodejs-mongodb)
-* [Building Web Apps With Node.js](http://www.pluralsight.com/courses/building-web-apps-nodejs)
-
-TDD/BDD:
-* [TDD as a Design Tool](http://www.pluralsight.com/courses/tdd-as-design-tool)
-* [Testing Clientside JavaScript](http://www.pluralsight.com/courses/testing-javascript)
-
-Best Practices for Software Startups:
-* [Best Practices for Software Startups](http://www.pluralsight.com/courses/startup-best-practices)
+##### For Additional Resources and Recommended Reading and Screenscasts Specific to the Final Project, [[visit the Resources wiki page|Resources]]:
 
 ### Editors and IDEs:
 
@@ -139,7 +88,6 @@ Recommended:
 * [Sublime Text](http://www.sublimetext.com/) - **Recommend**, although I recommend using it in Vintage mode (i.e. as a Vim editor)
 * [Atom editor](https://atom.io/) - not quite ready for prime time
 * [WebStorm - by far the best IDE for JavaScript development](https://www.jetbrains.com/webstorm/)
-
 
 Command Line:
 * [zsh](http://www.zsh.org/)
@@ -183,8 +131,8 @@ Databases:
 * [socket.io - node.js realtime framework server](https://github.com/Automattic/socket.io)
 
 ### Server Frameworks
-* [express]()
-* [koa]()
+* [express](http://expressjs.com/)
+* [koa](http://koajs.com/)
 * [restify - REST framework](https://github.com/mcavage/node-restify)
 * [hapi - HTTP Server framework](http://hapijs.com/) - https://github.com/hapijs/hapi
 
@@ -194,8 +142,6 @@ Testing Frameworks:
 [mocha](https://github.com/mochajs/mocha) - simple, flexible, fun test framework
 
 ## One More Quote to Live By
-
-
 
 > How long are you going to wait before you demand the best for yourself and in no instance bypass the discriminations of reason? You have been given the principles that you ought to endorse, and you have endorsed them. What kind of teacher, then, are you still waiting for in order to refer your self-improvement to him? You are no longer a boy, but a full-grown man. If you are careless and lazy now and keep putting things off and always deferring the day after which you will attend to yourself, you will not notice that you are making no progress, but you will live and die as someone quite ordinary.
 > From now on, then, resolve to live as a grown-up who is making progress, and make whatever you think best a law that you never set aside. And whenever you encounter anything that is difficult or pleasurable, or highly or lowly regarded, remember that the contest is now: you are at the Olympic Games, you cannot wait any longer, and that your progress is wrecked or preserved by a single day and a single event. That is how Socrates fulfilled himself by attending to nothing except reason in everything he encountered. And you, although you are not yet a Socrates, should live as someone who at least wants to be a Socrates. ― Epictetus
