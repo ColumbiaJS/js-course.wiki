@@ -128,7 +128,7 @@ References:
 #### TOPICS
 * Advanced JavaScript
 
-#### READINGS AND SCREENCASTS - Project and Team Dependent - [[see Resources|Resources]
+#### READINGS AND SCREENCASTS - Project and Team Dependent - [[see Resources|Resources]]
 
 Additional Resources:
 [[Resources]]
