@@ -4,6 +4,7 @@
 
 <!-- MarkdownTOC depth=0 -->
 
+- [Sign up for Codewars](#sign-up-for-codewars)
 - [Most Relevant Resources for Team Projects:](#most-relevant-resources-for-team-projects)
   - [BOOKS:](#books)
     - [Recommended Node.js Book:](#recommended-nodejs-book)
@@ -28,6 +29,10 @@
     - [Other Important Frameworks/Libraries (React, D3, etc.):](#other-important-frameworkslibraries-react-d3-etc)
 
 <!-- /MarkdownTOC -->
+
+## Sign up for Codewars
+
+[Sign up for codewars.com](www.codewars.com/r/D5BH2A) and do some kata.  It's an awesome way to learn JavaScript!
 
 ## Most Relevant Resources for Team Projects:
 
