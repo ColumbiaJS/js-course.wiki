@@ -1,3 +1,7 @@
+[[◄ Back (The Final Project)|Final Project]]
+
+#### Table of Contents
+
 <!-- MarkdownTOC depth=0 -->
 
 - [Most Relevant Resources for Team Projects:](#most-relevant-resources-for-team-projects)
@@ -142,3 +146,5 @@ or
 #### Other Important Frameworks/Libraries (React, D3, etc.):
 * [React Fundamentals](http://www.pluralsight.com/courses/react-fundamentals)
 * [D3.js Data Visualization Fundamentals](http://www.pluralsight.com/courses/d3js-data-visualization-fundamentals)
+
+[[◄ Back (The Final Project)|Final Project]]

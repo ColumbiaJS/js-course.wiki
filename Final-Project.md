@@ -1,4 +1,4 @@
-[[◄ Back (Grading)|Grading]]
+[[◄ Back (Workshops)|Workshops]]`      ` [[Next (Resources) ►|Resources]]
 
 ## Final Project
 ----------------
@@ -197,4 +197,4 @@ Also you've probably guessed from the fact that pretty much everything I do is i
 * angular dropbox
 * and so on and so forth...
 
-[[◄ Back (Grading)|Grading]]
+[[◄ Back (Workshops)|Workshops]]`      ` [[Next (Resources) ►|Resources]]

@@ -4,7 +4,9 @@
 * [[Github Workflow]]
 * [[The Setup]]
 * [[Grading]]
+* [[Workshops]]
 * [[The Final Project|Final Project]]
+* [[Resources]]
 
 **JavaScript**
 * [[The Basics]]

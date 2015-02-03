@@ -1,3 +1,5 @@
+[[◄ Back (Grading)|Grading]]`      ` [[Next (The Final Project) ►|Final Project]]
+
 <!-- MarkdownTOC depth=0 -->
 
 - [WORKSHOPS](#workshops)
@@ -65,3 +67,5 @@ If you want to learn Sass:
 ### Resources
 
 [[See the Resources Wiki Page|Resources]] and consult with me on appropriate readings, tutorials, etc.
+
+[[◄ Back (Grading)|Grading]]`      ` [[Next (The Final Project) ►|Final Project]]
