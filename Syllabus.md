@@ -80,7 +80,7 @@ OOJ: Chapters 5, 6, and 7
 
 Chapter 5. Prototype
 Chapter 6. Inheritance [and optionally](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Inheritance_and_the_prototype_chain)
-Chapter 7. The Browser Environment
+Chapter 7. The Browser Environment (optional/skim)
 
 [The Revealing Module Pattern](http://addyosmani.com/resources/essentialjsdesignpatterns/book/#revealingmodulepatternjavascript)
 
