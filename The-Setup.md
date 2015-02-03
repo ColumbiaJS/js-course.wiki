@@ -1,5 +1,7 @@
 [[◄ Back (Github Workflow)|Github Workflow]] `      ` [[Next (Grading) ►|Grading]]
 
+#### Table of Contents
+
 First, consider using [laptop](https://github.com/thoughtbot/laptop) if you haven't already - it will setup a whole bunch of this for you
 
 1. Setup git. Refer to [Jae's excellent tutorial](http://www.cs.columbia.edu/~jae/3157/files/git-tutorial.pdf) and [the accompanying recitation](https://github.com/serenasimkus/cs3157-recitations/blob/master/recitation-3.md)

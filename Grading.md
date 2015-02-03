@@ -1,7 +1,6 @@
 [[◄ Back (The Setup) |The Setup]] `      ` [[Next (Workshops) ►|Workshops]]
 
-Grading
---------------------------------------------------------------
+#### Table of Contents
 
 <!-- MarkdownTOC depth=0 -->
 

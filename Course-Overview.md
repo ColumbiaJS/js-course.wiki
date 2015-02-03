@@ -1,5 +1,7 @@
 [[Next (Syllabus) ►|Syllabus]]
 
+#### Table of Contents
+
 <!-- MarkdownTOC depth=0 -->
 
 - [Some Epictetus to Live By](#some-epictetus-to-live-by)

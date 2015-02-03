@@ -1,7 +1,6 @@
 [[◄ Back (Workshops)|Workshops]]`      ` [[Next (Resources) ►|Resources]]
 
-## Final Project
-----------------
+#### Table of Contents
 
 <!-- MarkdownTOC depth=0 -->
 

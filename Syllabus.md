@@ -1,5 +1,7 @@
 [[◄ Back (Course Overview)|Course Overview]] `      ` [[Next (Github Workflow) ►|Github Workflow]]
 
+#### Table of Contents
+
 <!-- MarkdownTOC depth=0 -->
 
 - [Week 1 (Class of Wed Jan 21): JavaScript Fundamentals](#week-1-class-of-wed-jan-21-javascript-fundamentals)

@@ -1,14 +1,16 @@
 [[◄ Back (Grading)|Grading]]`      ` [[Next (The Final Project) ►|Final Project]]
 
+#### Table of Contents
+
 <!-- MarkdownTOC depth=0 -->
 
 - [WORKSHOPS](#workshops)
-- [WORKSHOP 1 (Sun Feb 8): ALL-DAY INTENSIVE WORKSHOP ON Angular.js and Node.js](#workshop-1-sun-feb-8-all-day-intensive-workshop-on-angularjs-and-nodejs)
+- [WORKSHOP 1 (Sun Feb 8)](#workshop-1-sun-feb-8)
   - [Schedule and Location (Coming Soon)](#schedule-and-location-coming-soon)
   - [Preparing for the Workshop:](#preparing-for-the-workshop)
     - [Learning HTML and CSS:](#learning-html-and-css)
     - [Other CSS resources:](#other-css-resources)
-- [WORKSHOP 2 (Sat Feb 28): ALL-DAY INTENSIVE WORKSHOP FOR TEAM PROJECTS Sat Feb 28](#workshop-2-sat-feb-28-all-day-intensive-workshop-for-team-projects-sat-feb-28)
+- [WORKSHOP 2 (Sat Feb 28)](#workshop-2-sat-feb-28)
   - [Schedule and Location (Coming Soon)](#schedule-and-location-coming-soon-1)
   - [Resources](#resources)
 
@@ -17,7 +19,8 @@
 WORKSHOPS
 ---------
 
-## WORKSHOP 1 (Sun Feb 8): ALL-DAY INTENSIVE WORKSHOP ON Angular.js and Node.js
+## WORKSHOP 1 (Sun Feb 8)
+*ALL-DAY INTENSIVE WORKSHOP ON Angular.js and Node.js*
 
 ### Schedule and Location (Coming Soon)
 
@@ -60,7 +63,8 @@ http://www.codecademy.com/en/tracks/web
 If you want to learn Sass:
 [Web Design with Sass (don't worry about Compass)](https://webdesign.tutsplus.com/courses/web-design-workflow-with-sass-and-compass)
 
-## WORKSHOP 2 (Sat Feb 28): ALL-DAY INTENSIVE WORKSHOP FOR TEAM PROJECTS Sat Feb 28
+## WORKSHOP 2 (Sat Feb 28)
+*ALL-DAY INTENSIVE WORKSHOP FOR TEAM PROJECTS*
 
 ### Schedule and Location (Coming Soon)
 
