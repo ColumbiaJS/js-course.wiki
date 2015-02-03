@@ -1,4 +1,4 @@
-[[◄ Back (The Setup) ►|The Setup]] `      ` [[Next (The Final Project) ►|Final Project]]
+[[◄ Back (The Setup) |The Setup]] `      ` [[Next (The Final Project) ►|Final Project]]
 
 Grading
 --------------------------------------------------------------
@@ -62,4 +62,4 @@ _If you don't know what SOLID is, don't worry!  Part of becomming a great progra
 
 *[Learning SOLID](https://code.tutsplus.com/series/the-solid-principles--cms-634)*
 
-[[◄ Back (The Setup) ►|The Setup]] `      ` [[Next (The Final Project) ►|Final Project]]
+[[◄ Back (The Setup) |The Setup]] `      ` [[Next (The Final Project) ►|Final Project]]
