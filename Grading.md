@@ -1,15 +1,19 @@
-## Grading for this class will adhere to the following rubric:
+Grading
 --------------------------------------------------------------
-
 
 <!-- MarkdownTOC depth=0 -->
 
+- [Grading Breakdown](#grading-breakdown)
 - [Homeworks](#homeworks)
 - [The Final Project](#the-final-project)
 - [Extensions](#extensions)
 - [Is There a Curve?](#is-there-a-curve)
 
 <!-- /MarkdownTOC -->
+
+### Grading Breakdown
+
+Grading for this class will adhere to the following simple rubric:
 
 | Course Requirement | % Grade  |
 |--------------------|------|
