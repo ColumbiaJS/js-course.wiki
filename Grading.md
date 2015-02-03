@@ -35,11 +35,7 @@ Each assignment will be graded as follows:
 * 33% STYLE - formatting, code convenstions, JavaScript style guide (this is easy if you are using jshint and jscs and are not getting any errors or warnings!)
 * 33% DESIGN - exhibits good design principles, i.e., efficient and [SOLID](http://en.wikipedia.org/wiki/SOLID_(object-oriented_design))
 
-If you don't know what SOLID is, don't worry!  Part of becomming a great programmer is learning SOLID, and learning SOLID takes time (I'm still learning to apply SOLID principles consistently, and probably always will be).  It's never easy to write great code, and while adhering to the principles of SOLID by no means guarantees that you're writing great code, it does serve as a really great guideline.  If you've never heard of SOLID before, don't worry, every CS class you take at Columbia should help you get better at it, even if it's never mentioned.  And starting to learn about it now will make you a better programmer in every class you take in the future.
-
-If you're not familiar with SOLID, **YOU DO NOT** have to spend hours reading up on SOLID.  If you're writing clear, concise, efficient programs, you'll already be following many of the principles behind SOLID.  **_You can do extremely well in this course and not read up on SOLID at all_**. I only mention it to give you a reference point for improving your design and coding skill if you want one.  In every class where you're graded on design, you're being graded on SOLID principles, whether you know it or not. So if you do want to read up on it, of course, you can [get the rundown from Wikipedia](http://en.wikipedia.org/wiki/SOLID_(object-oriented_design)), but I also highly recommend this nice introductory series on SOLID:
-
-[Learning SOLID](https://code.tutsplus.com/series/the-solid-principles--cms-634)
+**_[A note about SOLID](#solid)_**
 
 
 ### [The Final Project](https://github.com/ColumbiaJS/js-course/wiki/Final-Project)
@@ -55,3 +51,11 @@ You are allowed 3 full late days (1 day = 24 hours after an assignment is due, o
 ### Is There a Curve?
 
 Don't worry, the answer is **yes**. As with nearly all courses in Computer Science at Columbia, this course is graded on a curve.
+
+
+<a name="solid"></a>
+_If you don't know what SOLID is, don't worry!  Part of becomming a great programmer is learning SOLID, and learning SOLID takes time (I'm still learning to apply SOLID principles consistently, and probably always will be).  It's never easy to write great code, and while adhering to the principles of SOLID by no means guarantees that you're writing great code, it does serve as a really great guideline.  If you've never heard of SOLID before, don't worry, every CS class you take at Columbia should help you get better at it, even if it's never mentioned.  And starting to learn about it now will make you a better programmer in every class you take in the future._
+
+_If you're not familiar with SOLID, **YOU DO NOT** have to spend hours reading up on SOLID.  If you're writing clear, concise, efficient programs, you'll already be following many of the principles behind SOLID.  **_You can do extremely well in this course and not read up on SOLID at all_**. I only mention it to give you a reference point for improving your design and coding skill if you want one.  In every class where you're graded on design, you're being graded on SOLID principles, whether you know it or not. So if you do want to read up on it, of course, you can [get the rundown from Wikipedia](http://en.wikipedia.org/wiki/SOLID_(object-oriented_design)), but I also highly recommend this nice introductory series on SOLID:_
+
+_[Learning SOLID](https://code.tutsplus.com/series/the-solid-principles--cms-634)_
