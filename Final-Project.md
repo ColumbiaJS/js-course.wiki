@@ -18,6 +18,8 @@
   - [Assembling into teams](#assembling-into-teams)
   - [Finding your team](#finding-your-team)
   - [Finalizing your teams](#finalizing-your-teams)
+- [PROJECT DESCRIPTION:](#project-description)
+- [Additional Notes:](#additional-notes)
 - [FORMAL MEETINGS](#formal-meetings)
 - [HOW TO GO ABOUT IT](#how-to-go-about-it)
 - [SUGGESTED PROJECTS](#suggested-projects)
@@ -108,7 +110,18 @@ To finalize your team, **_one_** of your team members must create a repo with yo
 |     |                  |           |        |      |
 |     |                  |           |        |      |
 |     |                  |           |        |      |
+
+### PROJECT DESCRIPTION:
+
+One line description of your initial project idea.
+
+### Additional Notes:
+
+You can include anything else that's relevant to the project below this.
 ```
+
+
+### A Note on the Table Format for the README:
 
 *note: this format is simply the table format for [Github-flavored markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).  You can just put the relevant info inside and it will make a nice table for you.*
 
@@ -148,12 +161,8 @@ Markdown | Less | Pretty
 *Still* | `renders` | **nicely**
 1 | 2 | 3
 
-### PROJECT DESCRIPTION:
 
-One line description of your initial project idea.
 
-You can include anything else that's relevant to the project below this.
-```
 
 ### FORMAL MEETINGS
 
