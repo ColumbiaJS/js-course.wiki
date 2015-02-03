@@ -1,3 +1,5 @@
+[[◄ Back (Github Workflow)|Github Workflow]] `      ` [[Next (Grading) ►|Grading]]
+
 First, consider using [laptop](https://github.com/thoughtbot/laptop) if you haven't already - it will setup a whole bunch of this for you
 
 1. Setup git. Refer to [Jae's excellent tutorial](http://www.cs.columbia.edu/~jae/3157/files/git-tutorial.pdf) and [the accompanying recitation](https://github.com/serenasimkus/cs3157-recitations/blob/master/recitation-3.md)
@@ -69,3 +71,5 @@ This course about WebStorm is also for Windows (although applies to Mac as well)
 http://www.pluralsight.com/courses/webstorm-fundamentals
 
 [also see Issue 1](https://github.com/ColumbiaJS/js-course/issues/1)
+
+[[◄ Back (Github Workflow)|Github Workflow]] `      ` [[Next (Grading) ►|Grading]]
