@@ -4,7 +4,6 @@
 
 <!-- MarkdownTOC depth=0 -->
 
-- [WORKSHOPS](#workshops)
 - [WORKSHOP 1 (Sun Feb 8)](#workshop-1-sun-feb-8)
   - [Schedule and Location (Coming Soon)](#schedule-and-location-coming-soon)
   - [Preparing for the Workshop:](#preparing-for-the-workshop)
