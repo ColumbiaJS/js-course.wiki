@@ -16,9 +16,6 @@
 
 <!-- /MarkdownTOC -->
 
-WORKSHOPS
----------
-
 ## WORKSHOP 1 (Sun Feb 8)
 *ALL-DAY INTENSIVE WORKSHOP ON Angular.js and Node.js*
 
