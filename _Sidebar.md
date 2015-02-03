@@ -3,6 +3,8 @@
 * [[Syllabus]]
 * [[Github Workflow]]
 * [[The Setup]]
+* [[Grading]]
+* [[The Final Project|Final Project]]
 
 **JavaScript**
 * [[The Basics]]
