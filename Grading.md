@@ -11,10 +11,11 @@
 
 <!-- /MarkdownTOC -->
 
-| HOMEWORKS      | 50%  |
-| FINAL PROJECT  | 50%  |
-|----------------|------|
-| TOTAL          | 100% |
+| Course Requirement | % Grade  |
+|--------------------|------|
+| HOMEWORKS          | 50%  |
+| FINAL PROJECT      | 50%  |
+| TOTAL              | 100% |
 
 ### Homeworks
 
