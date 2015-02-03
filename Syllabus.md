@@ -40,9 +40,9 @@ Fundamentals of Javascript; Essential Concepts - hoisting, function versus block
 
 Prerequisite: W1004 or Equivalent
 
-## Week 1 (Class of Wed Jan 21): JavaScript Fundamentals
+### Week 1 (Class of Wed Jan 21): JavaScript Fundamentals
 
-### TOPICS
+#### TOPICS
 * Setup and Tools
 * Course Overview
 * Resources and Recommended Reading
@@ -51,16 +51,16 @@ Prerequisite: W1004 or Equivalent
 * Essential Concepts: hoisting, lexical versus dynamic scope, function versus block scope, scopes and closures, first-class functions, nested functions, prototypal inheritance, context and this, asynchronous programming
 * Testing
 
-## Week 2 (Class of Wed Jan 28): Javascript Fundamentals Part 2
+### Week 2 (Class of Wed Jan 28): Javascript Fundamentals Part 2
 
-### TOPICS
+#### TOPICS
 * Essential Concepts, Part 2
 * A thorough introduction to Node.js
 * Some JavaScript History
 * ColumbiaJS github workflow
 * Finalize Teams
 
-### READINGS
+#### READINGS
 
 OOJ: Chapter 2 (optional), Chapters 3-4
 
@@ -68,19 +68,19 @@ Chapter 2. (optional) Primitive Data Types, Arrays, Loops, and Conditions
 Chapter 3. Functions
 Chapter 4. Objects
 
-## Week 3 (Class of Wed Feb 4): Asynchronous Programming and JavaScript Design Patterns
+### Week 3 (Class of Wed Feb 4): Asynchronous Programming and JavaScript Design Patterns
 
-### TOPICS
+#### TOPICS
 * Advanced asynchronous programming patterns and concepts
 * Design Patterns: chaining, asynchronous module definitions, dependency injection, pub/sub, req/res, the module pattern and the revealing module pattern, the observer pattern
 
-### READINGS (FOR WEEKS 3 and 4)
+#### READINGS (FOR WEEKS 3 and 4)
 
 OOJ: Chapters 5, 6, and 7
 
-Chapter 5. Prototype
-Chapter 6. Inheritance [and optionally](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Inheritance_and_the_prototype_chain)
-Chapter 7. The Browser Environment (optional/skim)
+* Chapter 5. Prototype
+* Chapter 6. Inheritance [and optionally](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Inheritance_and_the_prototype_chain)
+* Chapter 7. The Browser Environment (optional/skim)
 
 [The Revealing Module Pattern](http://addyosmani.com/resources/essentialjsdesignpatterns/book/#revealingmodulepatternjavascript)
 
@@ -91,44 +91,44 @@ References:
 * [MDN Promise Article](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
 * Promise References: https://www.promisejs.org/, https://github.com/kriskowal/q
 
-## ALL-DAY INTENSIVE WORKSHOP ON Angular.js and Node.js: Sun Feb 8
+### ALL-DAY INTENSIVE WORKSHOP ON Angular.js and Node.js: Sun Feb 8
 
-### TOPICS: See [[Workshops]]
+#### TOPICS: See [[Workshops]]
 
-### READINGS AND SCREENCASTS: [[see Resources|Resources]
+#### READINGS AND SCREENCASTS: [[see Resources|Resources]]
 
-## Week 4 (Class of Wed Feb 11): Design Patterns Part 2
+### Week 4 (Class of Wed Feb 11): Design Patterns Part 2
 
-### TOPICS
+#### TOPICS
 * Design Patterns Part 2
 
-### READINGS (See Week 3 READINGS)
+#### READINGS (See Week 3 READINGS)
 
-## Week 5 (Class of Wed Feb 18): Complex Functions and Objects & Project Discussions
+### Week 5 (Class of Wed Feb 18): Design Patterns Part 3 & Project Discussions
 
-### TOPICS
+#### TOPICS
 * Working with complex functions and objects
 * Tooling and techniques for managing and controlling complexity
 
-### READINGS AND SCREENCASTS - Project and Team Dependent - [[see Resources|Resources]
+#### READINGS AND SCREENCASTS - Project and Team Dependent - [[see Resources|Resources]]
 
-## Week 6 (Class of Wed Feb 25): Advanced JavaScript & Project Discussions
+### Week 6 (Class of Wed Feb 25): Complex Functions and Objects & Project Discussions
 
-### READINGS AND SCREENCASTS - Project and Team Dependent - [[see Resources|Resources]
+#### READINGS AND SCREENCASTS - Project and Team Dependent - [[see Resources|Resources]]
 
-## ALL-DAY INTENSIVE WORKSHOP FOR TEAM PROJECTS Sat Feb 28
+### ALL-DAY INTENSIVE WORKSHOP FOR TEAM PROJECTS Sat Feb 28
 
-### TOPICS: See [[Workshops]]
+#### TOPICS: See [[Workshops]]
 
-### READINGS AND SCREENCASTS: [[see Resources|Resources]
+#### READINGS AND SCREENCASTS: [[see Resources|Resources]]
 
-## Week 7 (Class of Wed Mar 4): JavaScript, Web Applications and the JavaScript Ecosystem
+### Week 7 (Class of Wed Mar 4): Advanced JavaScript JavaScript, Web Applications and the JavaScript Ecosystem
 
 
-### TOPICS
+#### TOPICS
 * Advanced JavaScript
 
-### READINGS AND SCREENCASTS - Project and Team Dependent - [[see Resources|Resources]
+#### READINGS AND SCREENCASTS - Project and Team Dependent - [[see Resources|Resources]
 
 Additional Resources:
 [[Resources]]
