@@ -17,6 +17,7 @@
 **Lectures**
 * [Lecture 2: JavaScript Exercises](https://github.com/ColumbiaJS/js-course/blob/master/lectures/javascript-exercises.pdf)
 * [Lecture 2: Node.js](https://github.com/ColumbiaJS/js-course/blob/master/lectures/nodejs.pdf)
+* [[Lecture 3]]
 
 **References**
 * [[API Reference on MDN|https://developer.mozilla.org/en-US/docs/Web/JavaScript]]
