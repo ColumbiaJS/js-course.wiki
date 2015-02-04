@@ -20,7 +20,7 @@
 
 #### TIME AND LOCATION 10 AM - 6 PM, CS LOUNGE
 
-*Tentative Schedule:*
+**_Tentative Schedule:_**
 
 **10 AM - 11 AM** Getting up and running with the MEAN stack
 
