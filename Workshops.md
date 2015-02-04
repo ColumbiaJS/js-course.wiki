@@ -22,10 +22,10 @@
 
 **_Tentative Schedule:_**
 
-**10 AM - 11 AM**
+**10 AM - 11 AM** <br>
 _Getting up and running with the MEAN stack_
 
-**11 AM - 1 PM**
+**11 AM - 1 PM** <br>
 _Angular from the Inside Out: Creating Your First Directive_
 
 **1 PM  - 2 PM**
