@@ -38,7 +38,7 @@ _The Framework: Learn to Use Angular to your Advantage_
 _Building out the app: Tie your directives together into a complete application_
 
 **4 PM  - 6 PM** <br>
-_Building out the Backend: Create a RESTful backend with Node, Express, and MongoDB and tie it into your Angular app_
+_Building out the back end: Create a RESTful back end with Node, Express, and MongoDB and tie it into your Angular app_
 
 
 ### Preparing for the Workshop:
