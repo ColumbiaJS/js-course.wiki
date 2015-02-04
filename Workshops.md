@@ -23,10 +23,15 @@
 Tentative Schedule:
 
 **10 AM - 11 AM** Getting up and running with the MEAN stack
+
 **11 AM - 1 PM**  Angular from the Inside Out
+
 **1 PM  - 2 PM**  Lunch
+
 **2 PM  - 3 PM**  The Framework
+
 **3 PM  - 4 PM**  Building out the app
+
 **4 PM  - 6 PM**  Building out the Backend
 
 
