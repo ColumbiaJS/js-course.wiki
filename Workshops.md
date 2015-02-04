@@ -5,12 +5,12 @@
 <!-- MarkdownTOC depth=0 -->
 
 - [WORKSHOP 1 (Sun Feb 8)](#workshop-1-sun-feb-8)
-  - [Schedule and Location (Coming Soon)](#schedule-and-location-coming-soon)
+  - [10 AM - 6 PM, CS LOUNGE](#10-am---6-pm-cs-lounge)
   - [Preparing for the Workshop:](#preparing-for-the-workshop)
     - [Learning HTML and CSS:](#learning-html-and-css)
     - [Other CSS resources:](#other-css-resources)
 - [WORKSHOP 2 (Sat Feb 28)](#workshop-2-sat-feb-28)
-  - [Schedule and Location (Coming Soon)](#schedule-and-location-coming-soon-1)
+  - [Schedule and Location (Coming Soon)](#schedule-and-location-coming-soon)
   - [Resources](#resources)
 
 <!-- /MarkdownTOC -->
@@ -18,7 +18,9 @@
 ## WORKSHOP 1 (Sun Feb 8)
 *ALL-DAY INTENSIVE WORKSHOP ON Angular.js and Node.js*
 
-### Schedule and Location (Coming Soon)
+##### 10 AM - 6 PM, CS LOUNGE
+
+
 
 ### Preparing for the Workshop:
 
