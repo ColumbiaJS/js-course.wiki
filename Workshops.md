@@ -5,7 +5,7 @@
 <!-- MarkdownTOC depth=0 -->
 
 - [WORKSHOP 1 (Sun Feb 8)](#workshop-1-sun-feb-8)
-  - [10 AM - 6 PM, CS LOUNGE](#10-am---6-pm-cs-lounge)
+  - [TIME AND LOCATION 10 AM - 6 PM, CS LOUNGE](#time-and-location-10-am---6-pm-cs-lounge)
   - [Preparing for the Workshop:](#preparing-for-the-workshop)
     - [Learning HTML and CSS:](#learning-html-and-css)
     - [Other CSS resources:](#other-css-resources)
@@ -24,15 +24,15 @@
 
 **10 AM - 11 AM** Getting up and running with the MEAN stack
 
-**11 AM - 1 PM**  Angular from the Inside Out
+**11 AM - 1 PM**  Angular from the Inside Out: Creating Your First Directive
 
 **1 PM  - 2 PM**  Lunch
 
-**2 PM  - 3 PM**  The Framework
+**2 PM  - 3 PM**  The Framework: Learn to Use Angular to your Advantage
 
-**3 PM  - 4 PM**  Building out the app
+**3 PM  - 4 PM**  Building out the app: Tie your directives together into a complete application
 
-**4 PM  - 6 PM**  Building out the Backend
+**4 PM  - 6 PM**  Building out the Backend: Create a RESTful backend with Node, Express, and MongoDB and tie it into your Angular app
 
 
 ### Preparing for the Workshop:
