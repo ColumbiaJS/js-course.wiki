@@ -18,7 +18,7 @@
 ## WORKSHOP 1 (Sun Feb 8)
 *ALL-DAY INTENSIVE WORKSHOP ON Angular.js and Node.js*
 
-##### 10 AM - 6 PM, CS LOUNGE
+#### TIME AND LOCATION 10 AM - 6 PM, CS LOUNGE
 
 Tentative Schedule:
 
