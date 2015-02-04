@@ -28,16 +28,16 @@ _Getting up and running with the MEAN stack_
 **11 AM - 1 PM** <br>
 _Angular from the Inside Out: Creating Your First Directive_
 
-**1 PM  - 2 PM**
+**1 PM  - 2 PM** <br>
 _Lunch_
 
-**2 PM  - 3 PM**
+**2 PM  - 3 PM** <br>
 _The Framework: Learn to Use Angular to your Advantage_
 
-**3 PM  - 4 PM**
+**3 PM  - 4 PM** <br>
 _Building out the app: Tie your directives together into a complete application_
 
-**4 PM  - 6 PM**
+**4 PM  - 6 PM** <br>
 _Building out the Backend: Create a RESTful backend with Node, Express, and MongoDB and tie it into your Angular app_
 
 
