@@ -2,6 +2,8 @@
 
 Today is a live coding session, but first things first:
 
+TODOS FOR TODAY:
+
 1. ACCEPT INVITATION TO COLLABORATE!
 
 2. FIND A TEAM! Either file an issue or be included in an issue for a team!
