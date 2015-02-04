@@ -20,6 +20,8 @@
 
 ##### 10 AM - 6 PM, CS LOUNGE
 
+Be there!
+
 
 
 ### Preparing for the Workshop:
