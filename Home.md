@@ -19,6 +19,9 @@
 * [Lecture 2: Node.js](https://github.com/ColumbiaJS/js-course/blob/master/lectures/nodejs.pdf) - click on 'view the full file' to download
 * [[Lecture 3]]
 
+**Resources**
+* [[Sublime Text 3 Setup]]
+
 **References**
 * [[API Reference on MDN|https://developer.mozilla.org/en-US/docs/Web/JavaScript]]
 
