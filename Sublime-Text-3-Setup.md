@@ -3,7 +3,6 @@
 - [Setting up Sublime Text](#setting-up-sublime-text)
   - [Link to My Color Scheme](#link-to-my-color-scheme)
   - [Link to My JavaScript Snippets](#link-to-my-javascript-snippets)
-- [My Preferences](#my-preferences)
   - [Caveat Emptor](#caveat-emptor)
 - [My Currently Installed Packages:](#my-currently-installed-packages)
   - [My Sublime Preferences](#my-sublime-preferences)
@@ -37,10 +36,6 @@ I modified my JavaScript snippets to fit best practices.  They can be found at h
 ```ssh
 git clone https://github.com/levbrie/opinionated-js-snippets.git ~/Library/Application Support/Sublime Text 3/Packages/
 ```
-
-## My Preferences
-
-My preferences can be found in this repo at [Preferences.sublime-settings] - they're fundamental to how ST3 works the way it does for me.  Be careful though - some of these are specific to installs I have so they might not all work with your plugins/settings.
 
 ### Caveat Emptor
 
