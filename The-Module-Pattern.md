@@ -1,4 +1,4 @@
-[[◄ Back (Objects)|Objects]]
+[[◄ Back (Objects)|Objects]] `      ` [[Next (Inheritance) ►|Inheritance]]
 
 <!-- MarkdownTOC depth=0 -->
 
@@ -142,4 +142,4 @@ var shoppingCart = (function () {
 })();
 ```
 
-[[◄ Back (Objects)|Objects]]
+[[◄ Back (Objects)|Objects]] `      ` [[Next (Inheritance) ►|Inheritance]]
