@@ -8,7 +8,7 @@
 - [Creating "empty" objects:](#creating-empty-objects)
 - [Performance and hasOwnProperty](#performance-and-hasownproperty)
 - [The Internal Prototype](#the-internal-prototype)
-- [Inheritance](#inheritance)
+- [Implementing Inheritance](#implementing-inheritance)
   - [1. Pseudo-classical inheritance using prototype chaining](#1-pseudo-classical-inheritance-using-prototype-chaining)
   - [2. Inherit only the prototype](#2-inherit-only-the-prototype)
   - [Inheritance with objects](#inheritance-with-objects)
@@ -23,6 +23,7 @@
   - [11. Borrowing constructors](#11-borrowing-constructors)
   - [12. Borrow a constructor and copy the prototype](#12-borrow-a-constructor-and-copy-the-prototype)
 - [Inheritance with Object.create()](#inheritance-with-objectcreate)
+- [Recommended Inheritance Implementation](#recommended-inheritance-implementation)
   - [Object.create() Syntax](#objectcreate-syntax)
 
 <!-- /MarkdownTOC -->
@@ -160,7 +161,7 @@ Foo.call(o);
 
 and when you later do `o.someProp;` it checks whether o has a property someProp. If not it checks `Object.getPrototypeOf(o).someProp` and if that doesn't exist it checks `Object.getPrototypeOf(Object.getPrototypeOf(o))`.someProp and so on.
 
-### Inheritance
+### Implementing Inheritance
 
 In JavaScript, there are many ways to implement inheritance.  As you'll see, although there is one in particular that I recommend you use when implementing inheritance, I rarely recommend implementing inheritance in JavaScript (all of these implementations can be found in greater detail in the course textbook, Stoyan Stefanov. Object-Oriented JavaScript).  Most of the code and examples below come directly from the book:
 
@@ -389,6 +390,8 @@ if (!Object.create) {
 This is almost line-for-line the implementation of prototypal inheritance described in OOJ #7 above.  How does it work:
 
 > This polyfill works by using a throwaway F function, and we override its .prototype property to point to the object we want to link to. Then we use new F() construction to make a new object that will be linked as we specified. - Simpson, Kyle (2014-07-11). You Don't Know JS: this & Object Prototypes (p. 108). O'Reilly Media. Kindle Edition.
+
+### Recommended Inheritance Implementation
 
 If you are going to use inheritance in JavaScript, I recommend that you use this particular version of pseudo-classical prototypal inheritance:
 
