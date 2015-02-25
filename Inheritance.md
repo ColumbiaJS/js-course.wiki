@@ -7,7 +7,7 @@
 - [A little class theory](#a-little-class-theory)
 - [Creating "empty" objects:](#creating-empty-objects)
 - [Performance and hasOwnProperty](#performance-and-hasownproperty)
-- [`](#Prototype)
+- [The Internal Prototype](#the-internal-prototype)
 - [Inheritance](#inheritance)
   - [1. Pseudo-classical inheritance using prototype chaining](#1-pseudo-classical-inheritance-using-prototype-chaining)
   - [2. Inherit only the prototype](#2-inherit-only-the-prototype)
@@ -135,7 +135,9 @@ hasOwnProperty is the only thing in JavaScript which deals with properties and d
 
 Note: It is not enough to check whether a property is undefined. The property might very well exist, but its value just happens to be set to undefined.
 
-### `[[Prototype]]`
+### The Internal Prototype
+
+`[[Prototype]]`
 
 prototype and Object.getPrototypeOf
 JavaScript is a bit confusing for developers coming from Java or C++, as it's all dynamic, all runtime, and it has no classes at all. It's all just instances (objects). Even the "classes" we simulate are just a function object.
