@@ -9,12 +9,21 @@
 - [Performance and hasOwnProperty](#performance-and-hasownproperty)
 - [`](#Prototype)
 - [Inheritance](#inheritance)
-  - [Inheritance with Constructors](#inheritance-with-constructors)
+  - [1. Pseudo-classical inheritance using prototype chaining](#1-pseudo-classical-inheritance-using-prototype-chaining)
+  - [2. Inherit only the prototype](#2-inherit-only-the-prototype)
   - [Inheritance with objects](#inheritance-with-objects)
-- [Object.create()](#objectcreate)
-- [Inheritance using `Object.create()`](#inheritance-using-objectcreate)
-  - [Syntax](#syntax)
-- [this](#this)
+  - [3. Temporary constructor](#3-temporary-constructor)
+  - [4. Copying the prototype properties](#4-copying-the-prototype-properties)
+  - [5. Copy all properties (shallow copy)](#5-copy-all-properties-shallow-copy)
+  - [6. Deep copy same as above, but recurse into objects Works with objects Copies properties Same as #5, but copies the objects by value Used in more recent versions of jQuery](#6-deep-copy-same-as-above-but-recurse-into-objects-works-with-objects-copies-properties-same-as-5-but-copies-the-objects-by-value-used-in-more-recent-versions-of-jquery)
+  - [7. Prototypal inheritance](#7-prototypal-inheritance)
+  - [8. Extend and augment](#8-extend-and-augment)
+  - [9. Multiple inheritance](#9-multiple-inheritance)
+  - [10. Parasitic inheritance](#10-parasitic-inheritance)
+  - [11. Borrowing constructors](#11-borrowing-constructors)
+  - [12. Borrow a constructor and copy the prototype](#12-borrow-a-constructor-and-copy-the-prototype)
+- [Inheritance with Object.create()](#inheritance-with-objectcreate)
+  - [Object.create() Syntax](#objectcreate-syntax)
 
 <!-- /MarkdownTOC -->
 
@@ -154,9 +163,7 @@ and when you later do `o.someProp;` it checks whether o has a property someProp.
 In JavaScript, there are many ways to implement inheritance.  As you'll see, although there is one in particular that I recommend you use when implementing inheritance, I rarely recommend implementing inheritance in JavaScript (all of these implementations can be found in greater detail in the course textbook, Stoyan Stefanov. Object-Oriented JavaScript).  Most of the code and examples below come directly from the book:
 
 
-#### Inheritance with Constructors
-
-1. Pseudo-classical inheritance using prototype chaining
+#### 1. Pseudo-classical inheritance using prototype chaining
 
 ```js
 Child.prototype = new Parent();
@@ -224,7 +231,7 @@ my.constructor Triangle(side, height)
 ```
 
 
-2. Inherit only the prototype
+#### 2. Inherit only the prototype
 
 ```js
 Child.prototype = Parent.prototype;
@@ -234,7 +241,7 @@ This method "copies" the parent's prototype.  What does that mean exactly?  As w
 
 #### Inheritance with objects
 
-3. Temporary constructor
+#### 3. Temporary constructor
 
 ```js
 function extend(Child, Parent) {  
@@ -248,7 +255,7 @@ function extend(Child, Parent) {  
 
 Works with constructors Uses the prototype chain Unlike #1, it only inherits properties of the prototype. Own properties (created with this inside the constructor) are not inherited. Used in YUI and Ext.js libraries Provides convenient access to the parent (through uber)
 
-4. Copying the prototype properties
+#### 4. Copying the prototype properties
 
 ```js
 function extend2(Child, Parent) {  
@@ -263,7 +270,7 @@ function extend2(Child, Parent) {  
 
 Works with constructors Copies properties Uses the prototype chain All properties of the parent prototype become properties of the child prototype No need to create a new object only for inheritance Shorter prototype chains
 
-5. Copy all properties (shallow copy)
+#### 5. Copy all properties (shallow copy)
 
 ```js
 function extendCopy(p) {  
@@ -279,9 +286,9 @@ function extendCopy(p) {  
 Works with objects Copies properties Very simple Used in Firebug, earlier jQuery and Prototype.js versions Also known as shallow copy Doesn't use prototypes
 
 
-6. Deep copy same as above, but recurse into objects Works with objects Copies properties Same as #5, but copies the objects by value Used in more recent versions of jQuery
+#### 6. Deep copy same as above, but recurse into objects Works with objects Copies properties Same as #5, but copies the objects by value Used in more recent versions of jQuery
 
-7. Prototypal inheritance
+#### 7. Prototypal inheritance
 
 ```js
 function object(o){  
@@ -293,7 +300,7 @@ function object(o){  
 
 Works with objects Uses the prototype chain No pseudo-classes; objects inherit from objects Leverages the benefits of the prototype
 
-8. Extend and augment
+#### 8. Extend and augment
 
 ```js
 function objectPlus(o, stuff) {  
@@ -311,7 +318,7 @@ function objectPlus(o, stuff) {  
 
 Works with objects Uses the prototype chain Copies properties Mix of prototypal inheritance (#7) and copying properties (#5) One function call to inherit and extend at the same time
 
-9. Multiple inheritance
+#### 9. Multiple inheritance
 
 ```js
 function multi() {  
@@ -328,7 +335,7 @@ function multi() {  
 
 Works with objects Copies properties A mixin-style implementation Copies all the properties of all the parent objects in the order of appearance
 
-10. Parasitic inheritance
+#### 10. Parasitic inheritance
 
 ```js
 function parasite(victim) {  
@@ -339,7 +346,7 @@ function parasite(victim) {  
 
 Works with objects Uses the prototype chain Constructor-like function, creates objects Copies an object; augments and returns the copy
 
-11. Borrowing constructors
+#### 11. Borrowing constructors
 
 ```js
 function Child() {  
@@ -350,7 +357,7 @@ function Child() {  
 Works with constructors Inherits only own properties Can be combined with #1 to inherit prototype too Easy way to deal with the issues when a child inherits a property that is an object (and therefore passed by reference)
 
 
-12. Borrow a constructor and copy the prototype
+#### 12. Borrow a constructor and copy the prototype
 
 ```js
 function Child() {  
@@ -361,7 +368,7 @@ extend2(Child, Parent);
 
 Works with constructors Uses the prototype chain Copies properties Combination of #11 and #4 Allows you to inherit both own properties and prototype properties without calling the parent
 
-### Object.create()
+### Inheritance with Object.create()
 
 These are the 12 implementations of inheritance found in Object-Oriented JavaScript, Chapter 6.  If you are going to use inheritance, I am going to recommend to you 2 ways of doing it, but neither of those can be found among these 12 methods.  Nor are we going to be able to cover all of them - not only would it take too much time - I don't think it's actually necessary.  Instead, I want to focus on why prototypal inheritance has caused so many problems and I want to take just a few of these implementations and dig in to how we can use prototypal inheritance effectively and productively.
 
@@ -381,10 +388,35 @@ This is almost line-for-line the implementation of prototypal inheritance descri
 
 > This polyfill works by using a throwaway F function, and we override its .prototype property to point to the object we want to link to. Then we use new F() construction to make a new object that will be linked as we specified. - Simpson, Kyle (2014-07-11). You Don't Know JS: this & Object Prototypes (p. 108). O'Reilly Media. Kindle Edition.
 
+If you are going to use inheritance in JavaScript, I recommend that you use this particular version of pseudo-classical prototypal inheritance:
 
-### Inheritance using `Object.create()`
+```js
+function Person(who) {
+  this.me = who;
+}
+Person.prototype.identify = function() {
+  return 'I am ' + this.me;
+};
 
-##### Syntax
+function Speaker(who) {
+  Person.call(this, who);
+}
+Speaker.prototype = Object.create(Person.prototype);
+Speaker.prototype.speak = function() {
+  alert('Hello, ' + this.identify() + '.');
+};
+
+var carrie = new Speaker('carrie');
+var margaret = new Speaker('margaret');
+
+carrie.speak();
+margaret.speak();
+```
+
+I think it's a good compromise between producing readable code that makes sense from both a classical and a prototypal perspective while eliminating most of the problems that arise from other pseudoclassical implementations. As I've said several times already, however, I strongly recommend that when you get to a point where you're thinking about using inheritance, you think very carefully about what you're doing and try to make sure that there isn't a better way to solve your problem.
+
+
+##### Object.create() Syntax
 
 > `Object.create(proto[, propertiesObject])`
 
@@ -425,98 +457,3 @@ console.log('Is rect an instance of Rectangle? ' + (rect instanceof Rectangle));
 console.log('Is rect an instance of Shape? ' + (rect instanceof Shape)); // true
 rect.move(1, 1); // Outputs, 'Shape moved.'
 ```
-
-
-### this
-
-The following examples come from: Simpson, Kyle (2014-07-11). You Don't Know JS: this & Object Prototypes (p. 2). O'Reilly Media. Kindle Edition.
-
-```js
-function identify() {
-  return this.name.toUpperCase();
-}
-
-function speak() {
-  var greeting = "Hello, I'm " + identify.call( this );
-  console.log( greeting );
-}
-
-var me = { name: "Kyle" };
-var you = { name: "Reader" };
-identify.call( me );
-// KYLE identify.call( you );
-// READER speak.call( me );
-// Hello, I'm KYLE speak.call( you );
-// Hello, I'm READER
-```
-
-This code snippet allows the identify() and speak() functions to be reused against multiple context objects (me and you), rather than needing a separate version of the function for each object.
-
-The first common temptation is to assume this refers to the function itself. That’s a reasonable grammatical inference, at least. Why would you want to refer to a function from inside itself? The most common reasons would be things like recursion (calling a function from inside itself) or having an event handler that can unbind itself when it’s first called.
-
-```js
-function foo( num) {
-  console.log( "foo: " + num ); // keep track of how many times ` foo ` is called
-  this.count ++;
-  foo.count = 0;
-  var i;
-  for (i = 0; i < 10; i ++) {
-    if (i > 5) { foo( i ); }
-  }
-}
-  // foo: 6
-  // foo: 7
-  // foo: 8
-  // foo: 9
-
-  // how many times was ` foo ` called?
-  console.log( foo.count ); // 0 -- WTF?
-```
-
-```js
-// sidestepping the issue
-function foo( num) {
-  console.log( "foo: " + num ); // keep track of how many times ` foo ` is called
-  foo.count ++;
-}
-
-foo.count = 0;
-var i;
-for (i = 0; i < 10; i ++) {
-  if (i > 5) {
-    foo( i );
-  }
-}
-// foo: 6
-// foo: 7
-// foo: 8
-// foo: 9
-// how many times was ` foo ` called?
-console.log( foo.count ); // 0 -- WTF?
-```
-
-```js
-function foo(num) {
-  console.log("foo: " + num); // keep track of how many times ` foo ` is called
-  // Note: ` this ` IS actually ` foo ` now, based on
-  // how ` foo ` is called (see below)
-  this.count ++;
-}
-foo.count = 0;
-var i;
-for (i = 0; i < 10; i ++) {
-  if (i > 5) {
-    // using ` call(..) `, we ensure the ` this `
-    // points at the function object (` foo `) itself
-    foo.call( foo, i );
-  }
-}
-// foo: 6
-// foo: 7
-// foo: 8
-// foo: 9
-// how many times was ` foo ` called?
-console.log( foo.count ); // 4
-```
-
-> We said earlier that this is not an author-time binding but a runtime binding. It is contextual based on the conditions of the function’s invocation. this binding has nothing to do with where a function is declared, but has instead everything to do with the manner in which the function is called. When a function is invoked, an activation record, otherwise known as an execution context, is created. This record contains information about where the function was called from (the call-stack), how the function was invoked, what parameters were passed, etc.
