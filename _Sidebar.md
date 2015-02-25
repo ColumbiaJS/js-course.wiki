@@ -24,7 +24,7 @@
 
 **Resources**
 * [[Dotfiles]]
-* [[Sublime Text 3 Setup|Sublime-Test-3-Setup]]
+* [[Sublime Text 3 Setup|Sublime-Text-3-Setup]]
 
 **References**
 * [[API Reference on MDN|https://developer.mozilla.org/en-US/docs/Web/JavaScript]]
