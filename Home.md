@@ -12,15 +12,19 @@
 * [[The Basics]]
 * [[Functions]]
 * [[Objects]]
-* [[Lecture 1]]
+* [[The Module Pattern|The-Module-Pattern]]
+* [[Inheritance]]
+
 
 **Lectures**
+* [[Lecture 1|Lecture-1]]
 * [Lecture 2: JavaScript Exercises](https://github.com/ColumbiaJS/js-course/blob/master/lectures/javascript-exercises.pdf) - click on 'view the full file' to download
 * [Lecture 2: Node.js](https://github.com/ColumbiaJS/js-course/blob/master/lectures/nodejs.pdf) - click on 'view the full file' to download
 * [[Lecture 3]]
 
 **Resources**
-* [[Sublime Text 3 Setup]]
+* [[Dotfiles]]
+* [[Sublime Text 3 Setup|Sublime-Test-3-Setup]]
 
 **References**
 * [[API Reference on MDN|https://developer.mozilla.org/en-US/docs/Web/JavaScript]]
