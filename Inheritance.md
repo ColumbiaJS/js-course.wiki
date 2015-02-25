@@ -181,7 +181,10 @@ function Triangle(side, height) {   
   this.name = 'Triangle';   
   this.side = side;   
   this.height = height;
-  this.getArea = function(){return this.side * this.height / 2;}; }
+  this.getArea = function(){
+    return this.side * this.height / 2;
+  };
+}
 ```
 
 The code that creates the inheritance hierarchy:
