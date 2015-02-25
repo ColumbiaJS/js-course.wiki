@@ -203,16 +203,25 @@ Triangle.prototype.constructor = Triangle;
 
 Now let's test what we have so far. Creating a Triangle object and calling its own getArea() method works as expected:
 
->>> var my = new Triangle(5, 10);
->>> my.getArea(); 25
+```js
+var my = new Triangle(5, 10);
+```
+
+```js
+my.getArea(); 25
+```
 
 Although the my object doesn't have its own toString() method, it inherited one and can call it. Note how the inherited method toString() binds the this object to my.
 
->>> my.toString() "Triangle"
+```js
+my.toString() "Triangle"
+```
 
 It's interesting to note what the JavaScript engine does when you call my.toString(): It loops through all of the properties of my and doesn't find a method called toString(). It looks at the object that my.\_\___proto____ points to; this object is the instance new TwoDShape() created during the inheritance process. Now the JavaScript engine loops through the instance of TwoDShape and doesn't find a toString() method. It then checks the \_\____proto_____ of that object. This time \_\____proto_____ points to the instance created by new Shape(). The instance of new Shape() is examined and toString() is finally found! This method is invoked in the context of my, meaning that this points to my. If you ask my, "who's your constructor?" it will report it correctly because of the constructor property reset that we did after inheriting:
 
->>> my.constructor Triangle(side, height)
+```js
+my.constructor Triangle(side, height)
+```
 
 
 2. Inherit only the prototype
