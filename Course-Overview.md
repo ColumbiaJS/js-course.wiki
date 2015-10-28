@@ -41,7 +41,7 @@ ldb2001@columbia.edu
 Did my undergrad here and at Stanford.  Did a Masters in France in linguistics and literary theory.  Started a PhD. in Philosophy - dropped out to become an entrepreneur.  Discovered CS.  Never looked back.
 
 M.S. in C.S. from Columbia
-Founder: Telepath.io
+Founder and CEO: Telepath, https://telepath.io
 
 ## Course Location and Info
 PROGRAMMING LANG: JAVASCRIPT <br />
