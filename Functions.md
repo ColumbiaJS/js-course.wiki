@@ -436,7 +436,7 @@ console.log(findMyCourse('js', courses)); // Found course: js
 
 ### Arguments
 
-All JavaScript functions, when called, contain an arguments object.  This object is array-like in that it has a length and that its properties can be accessed by index, but it is not an array.  If a funciton is called with too few arguments, the parameters that do not receive arguments will be set to undefined.  If it receives too many, they will be ignored. This is great for situations where we want to take in arbitrary number of arguments, or want to create a function with optional arguments.  As you can see in almost all of the built-in array methods, providing optional arguments is extremely common in JavaScript, especially when callbacks are involved.
+All JavaScript functions, when called, contain an arguments object.  This object is array-like in that it has a length and that its properties can be accessed by index, but it is not an array.  If a function is called with too few arguments, the parameters that do not receive arguments will be set to undefined.  If it receives too many, they will be ignored. This is great for situations where we want to take an arbitrary number of arguments, or want to create a function with optional arguments.  As you can see in almost all of the built-in array methods, providing optional arguments is extremely common in JavaScript, especially when callbacks are involved.
 
 ### The 4 Forms of Invocation
 
