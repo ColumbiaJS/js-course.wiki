@@ -72,10 +72,6 @@ Instead Use:
 
 __null is actually an object as well__
 
-## Arrays
+## Arrays, Objects & Functions
 
-Arrays are objects, and compared to the Arrays you're used to, they're very forgiving.
-
-## Objects
-
-## Functions
+Arrays are objects, and compared to the Arrays you're used to, they're very forgiving. We'll cover these in greater detail in future lessons.
