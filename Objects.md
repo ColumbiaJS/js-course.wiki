@@ -100,7 +100,7 @@ Starting with JavaScript 1.5, you can use ISO 8859-1 or Unicode letters such as 
 
 ### instanceof
 
-In Object-Oriented JavaScript, the author says that the **instanceof** operator is not used to test if an object was created with a specific constructor function, says, and that:
+In Object-Oriented JavaScript, the author says that the **instanceof** operator is not used to test if an object was created with a specific constructor function, and that:
 
 ```js
 function Calculator() {}
