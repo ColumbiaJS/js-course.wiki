@@ -68,7 +68,7 @@ myImmediatelyInvokedCounterModule.resetCounter();     // reset from 3
 
 ### The Revealing Module Pattern
 
-The version of the module pattern that you will see most often, and that I recomment you use most often, is the revealing module pattern.
+The version of the module pattern that you will see most often, and that I recommend you use, is the revealing module pattern.
 
 ```js
 var myRevealingModule = (function () {
